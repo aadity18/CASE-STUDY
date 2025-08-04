@@ -1,0 +1,239 @@
+package com.hms.reservations.controller;
+
+import com.hms.reservations.entity.Reservation;
+import com.hms.reservations.entity.ReservationSearchCriteria;
+//import com.hms.reservations.entity.Room;
+import com.hms.reservations.service.ReservationService;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+import org.mockito.InjectMocks;
+import org.mockito.Mock;
+import org.mockito.MockitoAnnotations;
+import org.springframework.http.ResponseEntity;
+
+import java.util.Arrays;
+import java.util.List;
+
+import static org.junit.jupiter.api.Assertions.*;
+import static org.mockito.ArgumentMatchers.*;
+import static org.mockito.Mockito.*;
+
+class ReservationControllerTest {
+
+//    @Mock
+//    private ReservationService reservationService;
+//
+//    @InjectMocks
+//    private ReservationController reservationController;
+//
+//    private Reservation reservation;
+//    private Room room;
+//    private ReservationSearchCriteria criteria;
+//
+//    @BeforeEach
+//    void setUp() {
+//        MockitoAnnotations.openMocks(this);
+//
+//        // Setup Reservation
+//        reservation = new Reservation();
+//        reservation.setId(1L);
+//        reservation.setCode("RES123");
+//        reservation.setCheckInDate("2025-05-01");
+//        reservation.setCheckOutDate("2025-05-05");
+//        reservation.setNumberOfChildren(2);
+//        reservation.setNumberOfAdults(2);
+//        reservation.setNumberOfNights(4);
+//        reservation.setStatus("Confirmed");
+//        reservation.setGuestId(1L);
+//        reservation.setRoomId(1L);
+//
+//        // Setup Room
+//        room = new Room();
+//        room.setId(1L);
+//        room.setRate(99.99);
+//        room.setStatus("Available");
+//
+//        // Setup ReservationSearchCriteria
+//        criteria = new ReservationSearchCriteria();
+//        criteria.setCheckIn("2025-05-01");
+//        criteria.setCheckOut("2025-05-05");
+//    }
+//
+//    @Test
+//    void getAllReservations_ReturnsReservationList() {
+//        // Arrange: Mock service to return a list of reservations
+//        List<Reservation> reservations = Arrays.asList(reservation);
+//        when(reservationService.getAllReservations()).thenReturn(reservations);
+//
+//        // Act: Call controller method
+//        ResponseEntity<List<Reservation>> response = reservationController.getAllReservations();
+//
+//        // Assert: Verify 200 OK and response body
+//        assertEquals(200, response.getStatusCodeValue(), "Expected 200 OK status");
+//        assertNotNull(response.getBody(), "Response body should not be null");
+//        assertEquals(1, response.getBody().size(), "Expected one reservation in response");
+//        Reservation returnedReservation = response.getBody().get(0);
+//        assertEquals(1L, returnedReservation.getId(), "Expected correct reservation ID");
+//        assertEquals("RES123", returnedReservation.getCode(), "Expected correct reservation code");
+//        assertEquals("2025-05-01", returnedReservation.getCheckInDate(), "Expected correct check-in date");
+//        assertEquals("2025-05-05", returnedReservation.getCheckOutDate(), "Expected correct check-out date");
+//        assertEquals(2, returnedReservation.getNumberOfChildren(), "Expected correct number of children");
+//        assertEquals(2, returnedReservation.getNumberOfAdults(), "Expected correct number of adults");
+//        assertEquals(4, returnedReservation.getNumberOfNights(), "Expected correct number of nights");
+//        assertEquals("Confirmed", returnedReservation.getStatus(), "Expected correct status");
+//        assertEquals(1L, returnedReservation.getGuestId(), "Expected correct guest ID");
+//        assertEquals(1L, returnedReservation.getRoomId(), "Expected correct room ID");
+//        verify(reservationService, times(1)).getAllReservations();
+//    }
+//
+//    @Test
+//    void getReservationById_ReturnsReservation_WhenFound() {
+//        // Arrange: Mock service to return a reservation
+//        when(reservationService.getReservationById(1L)).thenReturn(reservation);
+//
+//        // Act: Call controller method
+//        ResponseEntity<Reservation> response = reservationController.getReservationById(1L);
+//
+//        // Assert: Verify 200 OK and response body
+//        assertEquals(200, response.getStatusCodeValue(), "Expected 200 OK status");
+//        assertNotNull(response.getBody(), "Response body should not be null");
+//        Reservation returnedReservation = response.getBody();
+//        assertEquals(1L, returnedReservation.getId(), "Expected correct reservation ID");
+//        assertEquals("RES123", returnedReservation.getCode(), "Expected correct reservation code");
+//        assertEquals("2025-05-01", returnedReservation.getCheckInDate(), "Expected correct check-in date");
+//        assertEquals("2025-05-05", returnedReservation.getCheckOutDate(), "Expected correct check-out date");
+//        assertEquals(2, returnedReservation.getNumberOfChildren(), "Expected correct number of children");
+//        assertEquals(2, returnedReservation.getNumberOfAdults(), "Expected correct number of adults");
+//        assertEquals(4, returnedReservation.getNumberOfNights(), "Expected correct number of nights");
+//        assertEquals("Confirmed", returnedReservation.getStatus(), "Expected correct status");
+//        assertEquals(1L, returnedReservation.getGuestId(), "Expected correct guest ID");
+//        assertEquals(1L, returnedReservation.getRoomId(), "Expected correct room ID");
+//        verify(reservationService, times(1)).getReservationById(1L);
+//    }
+//
+//    @Test
+//    void getReservationById_Returns404_WhenNotFound() {
+//        // Arrange: Mock service to return null
+//        when(reservationService.getReservationById(1L)).thenReturn(null);
+//
+//        // Act: Call controller method
+//        ResponseEntity<Reservation> response = reservationController.getReservationById(1L);
+//
+//        // Assert: Verify 404 Not Found
+//        assertEquals(404, response.getStatusCodeValue(), "Expected 404 Not Found status");
+//        assertNull(response.getBody(), "Response body should be null");
+//        verify(reservationService, times(1)).getReservationById(1L);
+//    }
+//
+//    @Test
+//    void addReservation_ReturnsSuccessMessage_WhenSuccessful() {
+//        // Arrange: Mock service to return success message
+//        when(reservationService.addReservation(any(Reservation.class)))
+//                .thenReturn("Reservation added successfully");
+//
+//        // Act: Call controller method
+//        ResponseEntity<String> response = reservationController.addReservation(reservation);
+//
+//        // Assert: Verify 200 OK and response body
+//        assertEquals(200, response.getStatusCodeValue(), "Expected 200 OK status");
+//        assertEquals("Reservation added successfully", response.getBody(), "Expected correct success message");
+//        verify(reservationService, times(1)).addReservation(any(Reservation.class));
+//    }
+//
+////    @Test
+////    void addReservation_Returns400_WhenInvalid() {
+////        // Arrange: Mock service to throw exception
+////        when(reservationService.addReservation(any(Reservation.class)))
+////                .thenThrow(new RuntimeException("Invalid reservation data"));
+////
+////        // Act & Assert: Verify exception is thrown
+////        RuntimeException thrown = assertThrows(RuntimeException.class,
+////                () -> reservationController.addReservation(reservation),
+////                "Expected RuntimeException to be thrown");
+////        assertEquals("Invalid reservation data", thrown.getMessage(), "Expected correct exception message");
+////
+////        // Verify: Exception handler returns 400
+////        ResponseEntity<String> response = reservationController.handleRuntimeException(
+////                new RuntimeException("Invalid reservation data"));
+////        assertEquals(400, response.getStatusCodeValue(), "Expected 400 Bad Request status");
+////        assertEquals("Invalid reservation data", response.getBody(), "Expected correct error message");
+////        verify(reservationService, times(1)).addReservation(any(Reservation.class));
+////    }
+//
+//    @Test
+//    void updateReservation_ReturnsSuccessMessage_WhenSuccessful() {
+//        // Arrange: Mock service to return success message
+//        when(reservationService.updateReservation(eq(1L), any(Reservation.class)))
+//                .thenReturn("Reservation updated successfully");
+//
+//        // Act: Call controller method
+//        ResponseEntity<String> response = reservationController.updateReservation(1L, reservation);
+//
+//        // Assert: Verify 200 OK and response body
+//        assertEquals(200, response.getStatusCodeValue(), "Expected 200 OK status");
+//        assertEquals("Reservation updated successfully", response.getBody(), "Expected correct success message");
+//        verify(reservationService, times(1)).updateReservation(eq(1L), any(Reservation.class));
+//    }
+//
+//    @Test
+//    void updateReservation_Returns400_WhenNotFound() {
+//        // Arrange: Mock service to return error message
+//        when(reservationService.updateReservation(eq(1L), any(Reservation.class)))
+//                .thenReturn("Reservation not found");
+//
+//        // Act: Call controller method
+//        ResponseEntity<String> response = reservationController.updateReservation(1L, reservation);
+//
+//        // Assert: Verify 400 Bad Request and response body
+//        assertEquals(400, response.getStatusCodeValue(), "Expected 400 Bad Request status");
+//        assertEquals("Reservation not found", response.getBody(), "Expected correct error message");
+//        verify(reservationService, times(1)).updateReservation(eq(1L), any(Reservation.class));
+//    }
+//
+//    @Test
+//    void deleteReservation_ReturnsSuccessMessage_WhenSuccessful() {
+//        // Arrange: Mock service to return success message
+//        when(reservationService.deleteReservation(1L)).thenReturn("Reservation deleted successfully");
+//
+//        // Act: Call controller method
+//        ResponseEntity<String> response = reservationController.deleteReservation(1L);
+//
+//        // Assert: Verify 200 OK and response body
+//        assertEquals(200, response.getStatusCodeValue(), "Expected 200 OK status");
+//        assertEquals("Reservation deleted successfully", response.getBody(), "Expected correct success message");
+//        verify(reservationService, times(1)).deleteReservation(1L);
+//    }
+//
+//    @Test
+//    void deleteReservation_Returns400_WhenNotFound() {
+//        // Arrange: Mock service to return error message
+//        when(reservationService.deleteReservation(1L)).thenReturn("Reservation not found");
+//
+//        // Act: Call controller method
+//        ResponseEntity<String> response = reservationController.deleteReservation(1L);
+//
+//        // Assert: Verify 400 Bad Request and response body
+//        assertEquals(400, response.getStatusCodeValue(), "Expected 400 Bad Request status");
+//        assertEquals("Reservation not found", response.getBody(), "Expected correct error message");
+//        verify(reservationService, times(1)).deleteReservation(1L);
+//    }
+//
+//    @Test
+//    void getAvailableRooms_ReturnsRoomList() {
+//        // Arrange: Mock service to return a list of available rooms
+//        List<Room> rooms = Arrays.asList(room);
+//        when(reservationService.getAvailableRooms(any(ReservationSearchCriteria.class))).thenReturn(rooms);
+//
+//        // Act: Call controller method
+//        ResponseEntity<List<Room>> response = reservationController.getAvailableRooms(criteria);
+//
+//        // Assert: Verify 200 OK and response body
+//        assertEquals(200, response.getStatusCodeValue(), "Expected 200 OK status");
+//        assertNotNull(response.getBody(), "Response body should not be null");
+//        assertEquals(1, response.getBody().size(), "Expected one room in response");
+//        assertEquals(1L, response.getBody().get(0).getId(), "Expected correct room ID");
+//        assertEquals(99.99, response.getBody().get(0).getRate(), "Expected correct room rate");
+//        assertEquals("Available", response.getBody().get(0).getStatus(), "Expected correct room status");
+//        verify(reservationService, times(1)).getAvailableRooms(any(ReservationSearchCriteria.class));
+//    }
+}

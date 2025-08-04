@@ -1,0 +1,2571 @@
+!SESSION 2025-07-12 22:55:11.598 -----------------------------------------------
+eclipse.buildId=4.35.0.202503181406
+java.version=21.0.6
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+This is a continuation of log file C:\Users\aadit\OneDrive\Desktop\CASE STUDY\.metadata\.bak_0.log
+Created Time: 2025-07-12 23:58:59.749
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-12 23:58:59.749
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-12 23:59:00.135
+!MESSAGE [Info]	[fetchCompletions] Request 718a53e4-4204-4795-a8dc-946155ba62b5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 369.5974000003189ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-12 23:59:01.034
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-12 23:59:01.453
+!MESSAGE [Info]	[fetchCompletions] Request 29a2830e-05d8-4984-b5d8-431d43d27ca7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 383.3226999999024ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-12 23:59:01.453
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-07-13 00:54:38.329
+!MESSAGE LS Hover Html and JDT hover html were naively concatenated as LS hover HTML BODY tag wasn't found
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-07-13 00:55:31.180
+!MESSAGE LS Hover Html and JDT hover html were naively concatenated as LS hover HTML BODY tag wasn't found
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 00:55:31.888
+!MESSAGE [Info]	[fetchCompletions] Request 9ec9327d-e997-4e4e-a1f1-6bb544a7bf58 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 723.0761999990791ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 00:55:31.889
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-07-13 00:55:35.099
+!MESSAGE LS Hover Html and JDT hover html were naively concatenated as LS hover HTML BODY tag wasn't found
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-07-13 00:56:27.202
+!MESSAGE [Info] Language ID not found for extension: xml
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 00:56:28.102
+!MESSAGE [Info]	[fetchCompletions] Request 4fc40220-0b1a-43c1-826e-70cc942dc2bb at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 466.8446000004187ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 00:56:28.112
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 00:56:28.607
+!MESSAGE [Info]	[fetchCompletions] Request 4075670a-5292-4dd8-b811-c32dcecc9046 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 307.80380000080913ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 00:56:28.609
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 00:56:35.805
+!MESSAGE Classpath changed for project: transaction-service
+
+!ENTRY org.eclipse.mylyn.tasks.ui 2 0 2025-07-13 01:01:04.022
+!MESSAGE No search provider was registered. Tasks search is not available.
+
+!ENTRY org.eclipse.ui.workbench 4 2 2025-07-13 01:33:50.135
+!MESSAGE Problems occurred when invoking code from plug-in: "org.eclipse.ui.workbench".
+!STACK 0
+java.lang.NullPointerException: Cannot invoke "org.eclipse.jface.viewers.IStructuredSelection.toList()" because "selection" is null
+	at org.sonarlint.eclipse.ui.internal.command.AbstractIssueCommand.getSelectedMarker(AbstractIssueCommand.java:55)
+	at org.sonarlint.eclipse.ui.internal.command.AbstractResolvedCommand.updateElement(AbstractResolvedCommand.java:81)
+	at org.eclipse.ui.internal.handlers.HandlerProxy.updateElement(HandlerProxy.java:433)
+	at org.eclipse.ui.internal.handlers.E4HandlerProxy.updateElement(E4HandlerProxy.java:124)
+	at org.eclipse.ui.internal.WorkbenchHandlerServiceHandler.updateElement(WorkbenchHandlerServiceHandler.java:43)
+	at org.eclipse.ui.internal.commands.CommandService$1.run(CommandService.java:261)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.ui.internal.commands.CommandService.refreshElements(CommandService.java:265)
+	at org.eclipse.ui.internal.handlers.HandlerProxy.refreshElements(HandlerProxy.java:443)
+	at org.eclipse.ui.internal.handlers.HandlerProxy.loadHandler(HandlerProxy.java:344)
+	at org.eclipse.ui.internal.handlers.HandlerProxy.setEnabled(HandlerProxy.java:221)
+	at org.eclipse.ui.internal.handlers.E4HandlerProxy.setEnabled(E4HandlerProxy.java:134)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:56)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.invokeUsingClass(InjectorImpl.java:299)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.invoke(InjectorImpl.java:233)
+	at org.eclipse.e4.core.contexts.ContextInjectionFactory.invoke(ContextInjectionFactory.java:174)
+	at org.eclipse.e4.core.commands.internal.HandlerServiceHandler.setEnabled(HandlerServiceHandler.java:91)
+	at org.eclipse.core.commands.Command.setEnabled(Command.java:856)
+	at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.canExecute(HandlerServiceImpl.java:170)
+	at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.canExecute(HandlerServiceImpl.java:157)
+	at org.eclipse.ui.internal.menus.MenuHelper$1.evaluate(MenuHelper.java:108)
+	at org.eclipse.e4.ui.internal.workbench.ContributionsAnalyzer.isCoreExpressionVisible(ContributionsAnalyzer.java:263)
+	at org.eclipse.e4.ui.internal.workbench.ContributionsAnalyzer.isVisible(ContributionsAnalyzer.java:237)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ContributionRecord.computeVisibility(ContributionRecord.java:167)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ContributionRecord.updateVisibility(ContributionRecord.java:98)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerRendererFilter.updateElementVisibility(MenuManagerRendererFilter.java:173)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerShowProcessor.showMenu(MenuManagerShowProcessor.java:248)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerShowProcessor.menuAboutToHide(MenuManagerShowProcessor.java:114)
+	at org.eclipse.jface.internal.MenuManagerEventHelper.showEventPostHelper(MenuManagerEventHelper.java:89)
+	at org.eclipse.jface.action.MenuManager.handleAboutToShow(MenuManager.java:468)
+	at org.eclipse.jface.action.MenuManager$2.menuShown(MenuManager.java:494)
+	at org.eclipse.swt.widgets.TypedListener.handleEvent(TypedListener.java:293)
+	at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:91)
+	at org.eclipse.swt.widgets.Display.sendEvent(Display.java:4321)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1208)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1232)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1213)
+	at org.eclipse.swt.widgets.Control.WM_INITMENUPOPUP(Control.java:5178)
+	at org.eclipse.swt.widgets.Control.windowProc(Control.java:4786)
+	at org.eclipse.swt.widgets.Canvas.windowProc(Canvas.java:336)
+	at org.eclipse.swt.widgets.Decorations.windowProc(Decorations.java:1482)
+	at org.eclipse.swt.widgets.Shell.windowProc(Shell.java:2354)
+	at org.eclipse.swt.widgets.Display.windowProc(Display.java:5089)
+	at org.eclipse.swt.internal.win32.OS.TrackPopupMenu(Native Method)
+	at org.eclipse.swt.widgets.Menu._setVisible(Menu.java:241)
+	at org.eclipse.swt.widgets.Display.runPopups(Display.java:4160)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3701)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1151)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:668)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:576)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:178)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:208)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:670)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:607)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1492)
+
+!ENTRY org.eclipse.ui 4 4 2025-07-13 01:33:50.139
+!MESSAGE Failed to update callback: org.sonarlint.eclipse.ui.internal.command.MarkAsResolvedCommand
+!STACK 0
+java.lang.NullPointerException: Cannot invoke "org.eclipse.jface.viewers.IStructuredSelection.toList()" because "selection" is null
+	at org.sonarlint.eclipse.ui.internal.command.AbstractIssueCommand.getSelectedMarker(AbstractIssueCommand.java:55)
+	at org.sonarlint.eclipse.ui.internal.command.AbstractResolvedCommand.updateElement(AbstractResolvedCommand.java:81)
+	at org.eclipse.ui.internal.handlers.HandlerProxy.updateElement(HandlerProxy.java:433)
+	at org.eclipse.ui.internal.handlers.E4HandlerProxy.updateElement(E4HandlerProxy.java:124)
+	at org.eclipse.ui.internal.WorkbenchHandlerServiceHandler.updateElement(WorkbenchHandlerServiceHandler.java:43)
+	at org.eclipse.ui.internal.commands.CommandService$1.run(CommandService.java:261)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.ui.internal.commands.CommandService.refreshElements(CommandService.java:265)
+	at org.eclipse.ui.internal.handlers.HandlerProxy.refreshElements(HandlerProxy.java:443)
+	at org.eclipse.ui.internal.handlers.HandlerProxy.loadHandler(HandlerProxy.java:344)
+	at org.eclipse.ui.internal.handlers.HandlerProxy.setEnabled(HandlerProxy.java:221)
+	at org.eclipse.ui.internal.handlers.E4HandlerProxy.setEnabled(E4HandlerProxy.java:134)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:56)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.invokeUsingClass(InjectorImpl.java:299)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.invoke(InjectorImpl.java:233)
+	at org.eclipse.e4.core.contexts.ContextInjectionFactory.invoke(ContextInjectionFactory.java:174)
+	at org.eclipse.e4.core.commands.internal.HandlerServiceHandler.setEnabled(HandlerServiceHandler.java:91)
+	at org.eclipse.core.commands.Command.setEnabled(Command.java:856)
+	at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.canExecute(HandlerServiceImpl.java:170)
+	at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.canExecute(HandlerServiceImpl.java:157)
+	at org.eclipse.ui.internal.menus.MenuHelper$1.evaluate(MenuHelper.java:108)
+	at org.eclipse.e4.ui.internal.workbench.ContributionsAnalyzer.isCoreExpressionVisible(ContributionsAnalyzer.java:263)
+	at org.eclipse.e4.ui.internal.workbench.ContributionsAnalyzer.isVisible(ContributionsAnalyzer.java:237)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ContributionRecord.computeVisibility(ContributionRecord.java:167)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ContributionRecord.updateVisibility(ContributionRecord.java:98)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerRendererFilter.updateElementVisibility(MenuManagerRendererFilter.java:173)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerShowProcessor.showMenu(MenuManagerShowProcessor.java:248)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerShowProcessor.menuAboutToHide(MenuManagerShowProcessor.java:114)
+	at org.eclipse.jface.internal.MenuManagerEventHelper.showEventPostHelper(MenuManagerEventHelper.java:89)
+	at org.eclipse.jface.action.MenuManager.handleAboutToShow(MenuManager.java:468)
+	at org.eclipse.jface.action.MenuManager$2.menuShown(MenuManager.java:494)
+	at org.eclipse.swt.widgets.TypedListener.handleEvent(TypedListener.java:293)
+	at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:91)
+	at org.eclipse.swt.widgets.Display.sendEvent(Display.java:4321)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1208)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1232)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1213)
+	at org.eclipse.swt.widgets.Control.WM_INITMENUPOPUP(Control.java:5178)
+	at org.eclipse.swt.widgets.Control.windowProc(Control.java:4786)
+	at org.eclipse.swt.widgets.Canvas.windowProc(Canvas.java:336)
+	at org.eclipse.swt.widgets.Decorations.windowProc(Decorations.java:1482)
+	at org.eclipse.swt.widgets.Shell.windowProc(Shell.java:2354)
+	at org.eclipse.swt.widgets.Display.windowProc(Display.java:5089)
+	at org.eclipse.swt.internal.win32.OS.TrackPopupMenu(Native Method)
+	at org.eclipse.swt.widgets.Menu._setVisible(Menu.java:241)
+	at org.eclipse.swt.widgets.Display.runPopups(Display.java:4160)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3701)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1151)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:668)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:576)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:178)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:208)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:670)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:607)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1492)
+
+!ENTRY org.eclipse.ui.workbench 4 2 2025-07-13 01:33:50.143
+!MESSAGE Problems occurred when invoking code from plug-in: "org.eclipse.ui.workbench".
+!STACK 0
+java.lang.NullPointerException: Cannot invoke "org.eclipse.jface.viewers.IStructuredSelection.toList()" because "selection" is null
+	at org.sonarlint.eclipse.ui.internal.command.AbstractIssueCommand.getSelectedMarker(AbstractIssueCommand.java:55)
+	at org.sonarlint.eclipse.ui.internal.command.AbstractResolvedCommand.updateElement(AbstractResolvedCommand.java:81)
+	at org.eclipse.ui.internal.handlers.HandlerProxy.updateElement(HandlerProxy.java:433)
+	at org.eclipse.ui.internal.handlers.E4HandlerProxy.updateElement(E4HandlerProxy.java:124)
+	at org.eclipse.ui.internal.WorkbenchHandlerServiceHandler.updateElement(WorkbenchHandlerServiceHandler.java:43)
+	at org.eclipse.ui.internal.commands.CommandService$1.run(CommandService.java:261)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.ui.internal.commands.CommandService.refreshElements(CommandService.java:265)
+	at org.eclipse.ui.internal.handlers.HandlerProxy.refreshElements(HandlerProxy.java:443)
+	at org.eclipse.ui.internal.handlers.HandlerProxy.loadHandler(HandlerProxy.java:344)
+	at org.eclipse.ui.internal.handlers.HandlerProxy.setEnabled(HandlerProxy.java:221)
+	at org.eclipse.ui.internal.handlers.E4HandlerProxy.setEnabled(E4HandlerProxy.java:134)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:56)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.invokeUsingClass(InjectorImpl.java:299)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.invoke(InjectorImpl.java:233)
+	at org.eclipse.e4.core.contexts.ContextInjectionFactory.invoke(ContextInjectionFactory.java:174)
+	at org.eclipse.e4.core.commands.internal.HandlerServiceHandler.setEnabled(HandlerServiceHandler.java:91)
+	at org.eclipse.core.commands.Command.setEnabled(Command.java:856)
+	at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.canExecute(HandlerServiceImpl.java:170)
+	at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.canExecute(HandlerServiceImpl.java:157)
+	at org.eclipse.ui.internal.menus.MenuHelper$1.evaluate(MenuHelper.java:108)
+	at org.eclipse.e4.ui.internal.workbench.ContributionsAnalyzer.isCoreExpressionVisible(ContributionsAnalyzer.java:263)
+	at org.eclipse.e4.ui.internal.workbench.ContributionsAnalyzer.isVisible(ContributionsAnalyzer.java:237)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ContributionRecord.computeVisibility(ContributionRecord.java:167)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ContributionRecord.updateVisibility(ContributionRecord.java:98)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerRendererFilter.updateElementVisibility(MenuManagerRendererFilter.java:173)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerShowProcessor.showMenu(MenuManagerShowProcessor.java:248)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerShowProcessor.menuAboutToHide(MenuManagerShowProcessor.java:114)
+	at org.eclipse.jface.internal.MenuManagerEventHelper.showEventPostHelper(MenuManagerEventHelper.java:89)
+	at org.eclipse.jface.action.MenuManager.handleAboutToShow(MenuManager.java:468)
+	at org.eclipse.jface.action.MenuManager$2.menuShown(MenuManager.java:494)
+	at org.eclipse.swt.widgets.TypedListener.handleEvent(TypedListener.java:293)
+	at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:91)
+	at org.eclipse.swt.widgets.Display.sendEvent(Display.java:4321)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1208)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1232)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1213)
+	at org.eclipse.swt.widgets.Control.WM_INITMENUPOPUP(Control.java:5178)
+	at org.eclipse.swt.widgets.Control.windowProc(Control.java:4786)
+	at org.eclipse.swt.widgets.Canvas.windowProc(Canvas.java:336)
+	at org.eclipse.swt.widgets.Decorations.windowProc(Decorations.java:1482)
+	at org.eclipse.swt.widgets.Shell.windowProc(Shell.java:2354)
+	at org.eclipse.swt.widgets.Display.windowProc(Display.java:5089)
+	at org.eclipse.swt.internal.win32.OS.TrackPopupMenu(Native Method)
+	at org.eclipse.swt.widgets.Menu._setVisible(Menu.java:241)
+	at org.eclipse.swt.widgets.Display.runPopups(Display.java:4160)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3701)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1151)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:668)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:576)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:178)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:208)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:670)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:607)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1492)
+
+!ENTRY org.eclipse.ui 4 4 2025-07-13 01:33:50.144
+!MESSAGE Failed to update callback: org.sonarlint.eclipse.ui.internal.command.ReOpenResolvedCommand
+!STACK 0
+java.lang.NullPointerException: Cannot invoke "org.eclipse.jface.viewers.IStructuredSelection.toList()" because "selection" is null
+	at org.sonarlint.eclipse.ui.internal.command.AbstractIssueCommand.getSelectedMarker(AbstractIssueCommand.java:55)
+	at org.sonarlint.eclipse.ui.internal.command.AbstractResolvedCommand.updateElement(AbstractResolvedCommand.java:81)
+	at org.eclipse.ui.internal.handlers.HandlerProxy.updateElement(HandlerProxy.java:433)
+	at org.eclipse.ui.internal.handlers.E4HandlerProxy.updateElement(E4HandlerProxy.java:124)
+	at org.eclipse.ui.internal.WorkbenchHandlerServiceHandler.updateElement(WorkbenchHandlerServiceHandler.java:43)
+	at org.eclipse.ui.internal.commands.CommandService$1.run(CommandService.java:261)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.ui.internal.commands.CommandService.refreshElements(CommandService.java:265)
+	at org.eclipse.ui.internal.handlers.HandlerProxy.refreshElements(HandlerProxy.java:443)
+	at org.eclipse.ui.internal.handlers.HandlerProxy.loadHandler(HandlerProxy.java:344)
+	at org.eclipse.ui.internal.handlers.HandlerProxy.setEnabled(HandlerProxy.java:221)
+	at org.eclipse.ui.internal.handlers.E4HandlerProxy.setEnabled(E4HandlerProxy.java:134)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:56)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.invokeUsingClass(InjectorImpl.java:299)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.invoke(InjectorImpl.java:233)
+	at org.eclipse.e4.core.contexts.ContextInjectionFactory.invoke(ContextInjectionFactory.java:174)
+	at org.eclipse.e4.core.commands.internal.HandlerServiceHandler.setEnabled(HandlerServiceHandler.java:91)
+	at org.eclipse.core.commands.Command.setEnabled(Command.java:856)
+	at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.canExecute(HandlerServiceImpl.java:170)
+	at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.canExecute(HandlerServiceImpl.java:157)
+	at org.eclipse.ui.internal.menus.MenuHelper$1.evaluate(MenuHelper.java:108)
+	at org.eclipse.e4.ui.internal.workbench.ContributionsAnalyzer.isCoreExpressionVisible(ContributionsAnalyzer.java:263)
+	at org.eclipse.e4.ui.internal.workbench.ContributionsAnalyzer.isVisible(ContributionsAnalyzer.java:237)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ContributionRecord.computeVisibility(ContributionRecord.java:167)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ContributionRecord.updateVisibility(ContributionRecord.java:98)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerRendererFilter.updateElementVisibility(MenuManagerRendererFilter.java:173)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerShowProcessor.showMenu(MenuManagerShowProcessor.java:248)
+	at org.eclipse.e4.ui.workbench.renderers.swt.MenuManagerShowProcessor.menuAboutToHide(MenuManagerShowProcessor.java:114)
+	at org.eclipse.jface.internal.MenuManagerEventHelper.showEventPostHelper(MenuManagerEventHelper.java:89)
+	at org.eclipse.jface.action.MenuManager.handleAboutToShow(MenuManager.java:468)
+	at org.eclipse.jface.action.MenuManager$2.menuShown(MenuManager.java:494)
+	at org.eclipse.swt.widgets.TypedListener.handleEvent(TypedListener.java:293)
+	at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:91)
+	at org.eclipse.swt.widgets.Display.sendEvent(Display.java:4321)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1208)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1232)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1213)
+	at org.eclipse.swt.widgets.Control.WM_INITMENUPOPUP(Control.java:5178)
+	at org.eclipse.swt.widgets.Control.windowProc(Control.java:4786)
+	at org.eclipse.swt.widgets.Canvas.windowProc(Canvas.java:336)
+	at org.eclipse.swt.widgets.Decorations.windowProc(Decorations.java:1482)
+	at org.eclipse.swt.widgets.Shell.windowProc(Shell.java:2354)
+	at org.eclipse.swt.widgets.Display.windowProc(Display.java:5089)
+	at org.eclipse.swt.internal.win32.OS.TrackPopupMenu(Native Method)
+	at org.eclipse.swt.widgets.Menu._setVisible(Menu.java:241)
+	at org.eclipse.swt.widgets.Display.runPopups(Display.java:4160)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3701)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1151)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:668)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:576)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:178)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:208)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:670)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:607)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1492)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:34:12.199
+!MESSAGE [Info]	[fetchChat] Request 0c489883-d10a-4a04-b43b-a73f45e9605b at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 600.8385000005364ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:34:12.327
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:34:13.107
+!MESSAGE [Info]	[fetchChat] Request 1bd21d01-2f3c-45f3-b754-6cef9ba8267b at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 735.7531000003219ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:34:16.739
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:34:17.209
+!MESSAGE [Info]	[fetchChat] Request a956c62b-be56-47cd-8447-d19fc3c2dfed at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 583.8735000006855ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:34:17.409
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:34:48.433
+!MESSAGE [Info]	[fetchChat] Request 66bec26e-5d16-447b-a4de-8e02e6342569 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 799.6203000005335ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:34:48.497
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:34:49.232
+!MESSAGE [Info]	[fetchChat] Request fa630930-00ac-4355-b360-128b09eb6b93 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 712.7927999999374ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:34:52.332
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:34:52.549
+!MESSAGE [Info]	[fetchChat] Request e39f524e-accf-4405-8cb0-f5a979471c5e at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 545.6064999997616ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:34:52.738
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:35:30.628
+!MESSAGE [Info]	[fetchChat] Request e9ef846e-675c-4d33-86ac-5aa84241252b at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 524.1851999983191ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:35:30.687
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:35:31.439
+!MESSAGE [Info]	[fetchChat] Request 10013df7-ceb7-4aeb-b141-ca0aadad7f52 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 728.582800000906ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:35:32.840
+!MESSAGE [Info]	[fetchChat] Request 7eee7337-a0fc-4d18-903f-4df2b947d762 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 532.3423999994993ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:35:32.841
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:35:32.874
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:36:05.373
+!MESSAGE [Info]	[fetchChat] Request 3baa54e4-16d6-43a5-bb82-3c710c7ca47f at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 537.8263000007719ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:36:05.438
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:36:06.152
+!MESSAGE [Info]	[fetchChat] Request c838c76a-8cb5-4a6d-97ec-fe5eca9ef3d0 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 690.9894999992102ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:36:08.912
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:36:08.913
+!MESSAGE [Info]	[fetchChat] Request f56326a5-6f3c-4f45-9aa7-077b678d1e29 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 710.6609000004828ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:36:08.914
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:36:24.992
+!MESSAGE [Info]	[fetchCompletions] Request 66c559dd-502a-4ce3-8762-1e4576941772 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 795.4269999992102ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:36:24.994
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:36:48.001
+!MESSAGE [Info]	[fetchCompletions] Request 657302ba-febc-457c-a57c-5059d74b77fe at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 327.4965000003576ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:36:48.002
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:37:09.948
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:37:09.949
+!MESSAGE [Info]	[fetchCompletions] Request c47c6344-8203-44ac-afbc-e53a33ed6755 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 291.1399000007659ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:37:10.253
+!MESSAGE [Info]	[fetchCompletions] Request fc56ac48-d26d-4bb8-84fb-518b6b471f84 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 287.6896999999881ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:37:10.254
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:37:10.594
+!MESSAGE [Info]	[fetchCompletions] Request d5d48ccb-3a34-44d6-a876-bb3ce7f53fa8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 309.2276999987662ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:37:10.595
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:40:30.000
+!MESSAGE [Info]	[fetchChat] Request de6b051b-7327-4818-b3ba-81b6cf840a9a at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1589.184999998659ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:40:30.433
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:40:31.144
+!MESSAGE [Info]	[fetchChat] Request 17b4b719-1671-4ce3-8e88-a9db1f06d134 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 687.376899998635ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:40:33.124
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:40:33.842
+!MESSAGE [Info]	[fetchChat] Request 8d0f450c-efd1-48a8-bcc5-937fd5927118 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1067.6760999988765ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:40:34.809
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:40:55.075
+!MESSAGE [Info]	[fetchCompletions] Request deb3749f-53c4-4710-a3da-0e8dc0657692 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 769.829299999401ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:40:55.076
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:41:18.823
+!MESSAGE [Info]	[fetchChat] Request aa3d8cf1-148a-428e-8ed2-d6f5f97715e2 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 580.2752999998629ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:41:19.155
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:41:20.087
+!MESSAGE [Info]	[fetchChat] Request 91d33802-60f6-446c-ac63-42e2a2b1fe09 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 914.3172999992967ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:41:26.793
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:41:26.794
+!MESSAGE [Info]	[fetchChat] Request b806da02-ee4e-4056-a5f0-9afbc91332b3 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 616.2270999997854ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:41:26.794
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:41:36.998
+!MESSAGE [Info]	[fetchCompletions] Request 03025c42-f454-4e2f-a136-b2ac74dffc2e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 377.6159000005573ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:41:36.999
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:42:08.513
+!MESSAGE [Info]	[fetchChat] Request a9aced9a-0981-4195-89d6-84263fd76e49 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 634.5376000013202ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:42:08.577
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:42:09.379
+!MESSAGE [Info]	[fetchChat] Request c7b3a296-446e-48f9-a931-1445ab7dc7e9 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 775.0988999996334ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:42:14.668
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:42:14.669
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:42:14.670
+!MESSAGE [Info]	[fetchChat] Request 279ddc75-daa2-4590-8b34-6c147996f96c at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 718.7706000003964ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:43:24.897
+!MESSAGE [Info]	[fetchChat] Request e1bdf3b0-60a8-4e30-bab4-f7e413db7707 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 716.4375999998301ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:43:24.936
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:43:25.826
+!MESSAGE [Info]	[fetchChat] Request b9335b69-da06-45bb-a343-df2572d20682 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 871.7142999991775ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:43:28.085
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:43:28.087
+!MESSAGE [Info]	[fetchChat] Request 6306f4f3-ded9-4509-8454-2f1ddf5f9697 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1196.2605999987572ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:43:28.182
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:43:39.890
+!MESSAGE [Info]	[fetchCompletions] Request fa334d6c-f621-4065-8639-9e36a70a5c57 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 611.9594000000507ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:43:39.890
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:43:53.256
+!MESSAGE [Info]	[fetchCompletions] Request 9e54b7f3-34a6-4a16-8fdf-08ecebd5477a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 266.54410000145435ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:43:53.258
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:44:21.813
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:44:21.814
+!MESSAGE [Info]	[fetchCompletions] Request 08f3a433-3275-4ec6-be8d-2d753f7eb8fa at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 248.4138999991119ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:46:40.028
+!MESSAGE [Info]	[fetchChat] Request c57829f0-5e62-4c32-b14d-3b6b56888ef1 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1586.1400999985635ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:46:40.085
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:46:41.161
+!MESSAGE [Info]	[fetchChat] Request fc48cea0-39f6-4e2c-80b4-c8470fa7bf0d at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 764.4662999995053ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:46:45.906
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:46:45.908
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:46:45.908
+!MESSAGE [Info]	[fetchChat] Request e6f6840f-b59c-4e0a-959a-b2720ac09bf8 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 669.2582000009716ms
+
+!ENTRY org.sonarlint.eclipse.ui 4 0 2025-07-13 01:47:25.827
+!MESSAGE org.sonarsource.sonarlint.shaded.org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Failed to retrieve finding details. Finding with key '18306745-9290-472a-b0ba-948efa54bead' not found.
+!STACK 0
+java.util.concurrent.ExecutionException: org.sonarsource.sonarlint.shaded.org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Failed to retrieve finding details. Finding with key '18306745-9290-472a-b0ba-948efa54bead' not found.
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:396)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2073)
+	at org.sonarlint.eclipse.core.internal.backend.SonarLintBackendService.getEffectiveIssueDetails(SonarLintBackendService.java:419)
+	at org.sonarlint.eclipse.ui.internal.job.DisplayProjectRuleDescriptionJob.doRun(DisplayProjectRuleDescriptionJob.java:53)
+	at org.sonarlint.eclipse.core.internal.jobs.AbstractSonarJob.run(AbstractSonarJob.java:37)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.sonarsource.sonarlint.shaded.org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Failed to retrieve finding details. Finding with key '18306745-9290-472a-b0ba-948efa54bead' not found.
+	at org.sonarsource.sonarlint.shaded.org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:220)
+	at org.sonarsource.sonarlint.shaded.org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:204)
+	at org.sonarsource.sonarlint.core.rpc.protocol.SingleThreadedMessageConsumer.lambda$new$0(SingleThreadedMessageConsumer.java:49)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:48:19.709
+!MESSAGE [Info]	[fetchChat] Request 9a34a0d7-9511-427e-845a-59d22789b3cc at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1057.5244000013918ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:48:19.710
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:48:20.557
+!MESSAGE [Info]	[fetchChat] Request bce27430-6296-43dd-a8a3-47bf6799f858 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 824.911100000143ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:48:29.375
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:48:29.376
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:48:29.376
+!MESSAGE [Info]	[fetchChat] Request de8b55f5-aa09-400b-afe4-228180144a21 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 768.2027000002563ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:48:38.123
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:48:38.123
+!MESSAGE [Info]	[fetchCompletions] Request 3c0381e8-796d-403b-a99b-3909f663264a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 1020.7571000009775ms
+
+!ENTRY org.sonarlint.eclipse.ui 4 0 2025-07-13 01:49:05.134
+!MESSAGE org.sonarsource.sonarlint.shaded.org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Failed to retrieve finding details. Finding with key '064f805b-4902-4e29-a93d-4ea3431c7502' not found.
+!STACK 0
+java.util.concurrent.ExecutionException: org.sonarsource.sonarlint.shaded.org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Failed to retrieve finding details. Finding with key '064f805b-4902-4e29-a93d-4ea3431c7502' not found.
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:396)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2073)
+	at org.sonarlint.eclipse.core.internal.backend.SonarLintBackendService.getEffectiveIssueDetails(SonarLintBackendService.java:419)
+	at org.sonarlint.eclipse.ui.internal.job.DisplayProjectRuleDescriptionJob.doRun(DisplayProjectRuleDescriptionJob.java:53)
+	at org.sonarlint.eclipse.core.internal.jobs.AbstractSonarJob.run(AbstractSonarJob.java:37)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.sonarsource.sonarlint.shaded.org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Failed to retrieve finding details. Finding with key '064f805b-4902-4e29-a93d-4ea3431c7502' not found.
+	at org.sonarsource.sonarlint.shaded.org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:220)
+	at org.sonarsource.sonarlint.shaded.org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:204)
+	at org.sonarsource.sonarlint.core.rpc.protocol.SingleThreadedMessageConsumer.lambda$new$0(SingleThreadedMessageConsumer.java:49)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+!ENTRY org.sonarlint.eclipse.ui 4 0 2025-07-13 01:49:20.847
+!MESSAGE org.sonarsource.sonarlint.shaded.org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Failed to retrieve finding details. Finding with key '18306745-9290-472a-b0ba-948efa54bead' not found.
+!STACK 0
+java.util.concurrent.ExecutionException: org.sonarsource.sonarlint.shaded.org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Failed to retrieve finding details. Finding with key '18306745-9290-472a-b0ba-948efa54bead' not found.
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:396)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2073)
+	at org.sonarlint.eclipse.core.internal.backend.SonarLintBackendService.getEffectiveIssueDetails(SonarLintBackendService.java:419)
+	at org.sonarlint.eclipse.ui.internal.job.DisplayProjectRuleDescriptionJob.doRun(DisplayProjectRuleDescriptionJob.java:53)
+	at org.sonarlint.eclipse.core.internal.jobs.AbstractSonarJob.run(AbstractSonarJob.java:37)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.sonarsource.sonarlint.shaded.org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Failed to retrieve finding details. Finding with key '18306745-9290-472a-b0ba-948efa54bead' not found.
+	at org.sonarsource.sonarlint.shaded.org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:220)
+	at org.sonarsource.sonarlint.shaded.org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:204)
+	at org.sonarsource.sonarlint.core.rpc.protocol.SingleThreadedMessageConsumer.lambda$new$0(SingleThreadedMessageConsumer.java:49)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:49:30.064
+!MESSAGE [Info]	[fetchChat] Request 00ad2b57-1884-43dc-bb2b-2ee674c0b476 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 710.2568999994546ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:49:30.124
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:49:31.033
+!MESSAGE [Info]	[fetchChat] Request ac98df82-93ad-48b0-83d3-a31eb2fa8f18 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 881.3830999992788ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:49:36.314
+!MESSAGE [Info]	[fetchChat] Request 0bfa467d-b409-4466-993d-8f80bf1144bc at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 731.4754999987781ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:49:36.314
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:49:36.315
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:49:48.916
+!MESSAGE [Info]	[fetchCompletions] Request 5dc48466-b09b-426d-aa0a-603bccf2b5d8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 445.73060000129044ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:49:48.917
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:49:55.754
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:49:55.755
+!MESSAGE [Info]	[fetchCompletions] Request 638250b2-bcfa-42d5-aa7b-08d32a376bca at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 357.44909999892116ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:51:07.428
+!MESSAGE [Info]	[fetchChat] Request 634e5151-20d1-484e-8ad1-18db67c56d18 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 604.0866000000387ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:51:07.472
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:51:08.332
+!MESSAGE [Info]	[fetchChat] Request 0938e71c-dc19-42f0-97de-c6099ccc501e at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 837.756700001657ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:51:14.806
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:51:14.807
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:51:14.807
+!MESSAGE [Info]	[fetchChat] Request 6f37d360-94f7-4663-84b3-800650049573 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 894.2928999997675ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:51:25.860
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:51:25.862
+!MESSAGE [Info]	[fetchCompletions] Request 6779f71f-bb5f-4ebe-aaa2-4c1ae2443e0f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 305.29410000145435ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:52:19.328
+!MESSAGE [Info]	[fetchChat] Request 6b7a3555-e71f-4b60-872f-243f0a36e97a at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 777.5970000009984ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:52:19.398
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:52:20.302
+!MESSAGE [Info]	[fetchChat] Request 10f5d343-fb1f-44b7-b539-1783b47f0573 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 879.5427000001073ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:52:31.572
+!MESSAGE [Info]	[fetchChat] Request 77e7ce2c-dbf5-44e3-8650-fa1dd6537723 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 986.8557000011206ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:52:31.573
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:52:31.574
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:52:40.209
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:52:40.210
+!MESSAGE [Info]	[fetchCompletions] Request 9c4d150d-4467-4f53-bbcf-8278d4ede3f5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 378.57260000146925ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:53:20.753
+!MESSAGE [Info]	[fetchChat] Request d96ce51d-f2e6-47d3-96b9-795534038b7c at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 788.0933999996632ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:53:20.755
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:53:21.609
+!MESSAGE [Info]	[fetchChat] Request 5e58d368-33e8-490f-875a-c89195e65b75 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 831.3110000006855ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:53:34.970
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:53:34.971
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:53:34.971
+!MESSAGE [Info]	[fetchChat] Request 4ec4a59b-a3df-4619-a248-cd24ede51a67 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 781.210699999705ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:54:33.372
+!MESSAGE [Info]	[fetchCompletions] Request bab290c8-3f29-466e-912e-9a1f4db409b9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 375.5664000008255ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:54:33.373
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:55:14.405
+!MESSAGE [Info]	[fetchChat] Request bcda6332-5910-43fd-bf36-01790f0ea51c at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 786.7537000011653ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:55:14.420
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:55:15.423
+!MESSAGE [Info]	[fetchChat] Request 9fd813e4-0de7-493c-8dee-ef0f81d466a4 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 971.1580999996513ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:55:25.338
+!MESSAGE [Info]	[fetchChat] Request e5e8777e-cd86-4aa5-a277-230195abb6a7 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 669.7088999990374ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:55:25.339
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:55:25.340
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:55:58.149
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:55:58.149
+!MESSAGE [Info]	[fetchCompletions] Request ab5886f1-9b01-4aa0-866b-2fdee03a55f0 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 766.416400000453ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:56:47.100
+!MESSAGE [Info]	[fetchChat] Request ed1abff3-d85e-42c2-bf99-c16266d15230 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1116.6950999982655ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:56:47.101
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:56:47.987
+!MESSAGE [Info]	[fetchChat] Request 37f662e1-ea71-4d7b-a9ab-e7765417471f at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 864.2673000004143ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:56:56.262
+!MESSAGE [Info]	[fetchChat] Request 666c14b5-e10d-4c75-a326-475b0380ba0d at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 690.1179999988526ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:56:56.263
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:56:56.263
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:57:04.128
+!MESSAGE [Info]	[fetchCompletions] Request d2aac567-d839-4819-a447-3766c799d6c4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 393.9951999988407ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:57:04.129
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-07-13 01:57:50.000
+!MESSAGE Javadoc unavailable. Failed to obtain it.
+!STACK 0
+java.lang.InterruptedException
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:386)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2096)
+	at org.eclipse.lsp4e.jdt.LSJavaHoverProvider.getHoverInfo2(LSJavaHoverProvider.java:66)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:165)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:131)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavaEditorTextHoverProxy.getHoverInfo2(JavaEditorTextHoverProxy.java:89)
+	at org.eclipse.jface.text.TextViewerHoverManager$1.run(TextViewerHoverManager.java:155)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:58:12.824
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 01:58:12.825
+!MESSAGE [Info]	[fetchCompletions] Request b4b25aac-b0e3-4af1-8765-513ea50b0b1c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 338.65139999985695ms
+!SESSION 2025-07-13 17:21:43.722 -----------------------------------------------
+eclipse.buildId=4.35.0.202503181406
+java.version=21.0.6
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-13 17:21:49.992
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.lemminx.uber-jar 4 0 2025-07-13 17:21:50.422
+!MESSAGE bundle org.eclipse.lemminx.uber-jar:0.29.0 (328) Component descriptor entry 'OSGI-INF/*.xml' not found
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-13 17:21:55.942
+!MESSAGE Logback config file: C:\Users\aadit\OneDrive\Desktop\CASE STUDY\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.0.20241001-1350.xml
+
+!ENTRY org.eclipse.ui 2 0 2025-07-13 17:21:56.901
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-07-13 17:21:56.901
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2025-07-13 17:21:57.482
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-07-13 17:21:57.483
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-07-13 17:22:05.881
+!MESSAGE Command list starting LS: org.springframework.tooling.boot.ls
+START:
+D:\sts-4.29.1.RELEASE\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529\jre\bin\javaw.exe
+-Dsts.lsp.client=eclipse
+-Xmx1024m
+-XX:TieredStopAtLevel=1
+-Dspring.config.location=classpath:/application.properties
+-Xlog:jni+resolve=off
+-XX:ErrorFile=C:/Users/aadit/OneDrive/Desktop/CASE STUDY/.metadata/.plugins/org.springframework.tooling.boot.ls/fatal-error-spring-boot_1752407525879
+-Dlanguageserver.hover-timeout=225
+-jar
+D:\sts-4.29.1.RELEASE\plugins\org.springframework.tooling.boot.ls_1.61.1.202503181316\servers\spring-boot-language-server\spring-boot-language-server-1.61.1-SNAPSHOT-exec.jar
+END
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 17:22:05.882
+!MESSAGE DelegatingStreamConnectionProvider - Starting Boot LS
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-07-13 17:22:05.917
+!MESSAGE Started org.springframework.tooling.boot.ls LS process 2092
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-07-13 17:22:10.436
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-07-13 17:22:10.508
+!MESSAGE [Info] Lsp agent started successfully.
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 17:22:10.672
+!MESSAGE Boot project ADDED: auth-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 17:22:10.673
+!MESSAGE Starting Boot LS...
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 17:22:10.674
+!MESSAGE Started Boot LS process
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 17:22:10.677
+!MESSAGE Boot project ADDED: eureka-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 17:22:10.678
+!MESSAGE Boot project ADDED: gateway-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 17:22:10.680
+!MESSAGE Boot project ADDED: guest-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 17:22:10.682
+!MESSAGE Boot project ADDED: notification-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 17:22:10.683
+!MESSAGE Boot project ADDED: reservation-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 17:22:10.685
+!MESSAGE Boot project ADDED: room-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 17:22:10.687
+!MESSAGE Boot project ADDED: staff-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 17:22:10.688
+!MESSAGE Boot project ADDED: transaction-service
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-07-13 17:22:10.744
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\aadit'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:22:14.679
+!MESSAGE [Info]	[lsp] GitHub Copilot Language Server 1.335.0 initialized
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-07-13 17:22:16.090
+!MESSAGE executing callback sts4.classpath.uvhfonaS FAILED
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 4 0 2025-07-13 17:22:16.091
+!MESSAGE TimeoutException
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+	at org.springframework.tooling.ls.eclipse.commons.LSP4ECommandExecutor.executeClientCommand(LSP4ECommandExecutor.java:31)
+	at org.springframework.tooling.jdt.ls.commons.classpath.SendClasspathNotificationsJob.flush(SendClasspathNotificationsJob.java:178)
+	at org.springframework.tooling.jdt.ls.commons.classpath.SendClasspathNotificationsJob.run(SendClasspathNotificationsJob.java:149)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:22:16.797
+!MESSAGE [Info]	[certificates] Removed 9 expired certificates
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:39:59.303
+!MESSAGE [Info]	[fetchChat] Request 1aba68be-5028-4895-891f-de3ba243009c at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 531.8033000000287ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:39:59.366
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:40:00.458
+!MESSAGE [Info]	[fetchChat] Request 5a5a3a77-79a3-4700-8108-00d4e74e1c64 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 844.3871000001673ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:40:02.937
+!MESSAGE [Info]	[fetchChat] Request 4e161dd5-4b0b-4944-be90-543151b991d1 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 566.0847000000067ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:40:02.938
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:40:03.178
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:40:50.810
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:40:50.811
+!MESSAGE [Info]	[fetchChat] Request 248a4880-2090-400a-a31b-8ede4c1544a2 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 598.1056999999564ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:40:51.619
+!MESSAGE [Info]	[fetchChat] Request cdbba870-867e-49af-a0c7-4bc707505368 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 792.5121999999974ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:40:54.231
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:40:54.723
+!MESSAGE [Info]	[fetchChat] Request 7bc02eb5-07d3-4a0b-8f60-6a550bb4644a at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 540.5478999998886ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:40:54.962
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:41:57.275
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:41:57.277
+!MESSAGE [Info]	[fetchCompletions] Request e8afef58-75dc-408b-8371-95a0aac3d1aa at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 871.6776000000536ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:41:59.080
+!MESSAGE [Info]	[fetchCompletions] Request bb663874-7191-4873-8446-69cc82a3c430 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 637.8715000001248ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:41:59.081
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.jface 2 0 2025-07-13 17:42:08.142
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2025-07-13 17:42:08.142
+!MESSAGE A conflict occurred for CTRL+SHIFT+T:
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.jdt.ui.navigate.open.type,Open Type,
+		Open a type in a Java editor,
+		Category(org.eclipse.ui.category.navigate,Navigate,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.jdt.ui.navigate.open.type"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.lsp4e.symbolInWorkspace,Go to Symbol in Workspace,
+		,
+		Category(org.eclipse.lsp4e.category,Language Servers,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.lsp4e.symbolInWorkspace"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-07-13 17:42:32.454
+!MESSAGE [Info] Language ID not found for extension: xml
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:42:33.226
+!MESSAGE [Info]	[fetchCompletions] Request 59ab5495-08b1-411d-ad53-fe5273f7f617 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 316.2577000001911ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:42:33.227
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:42:34.273
+!MESSAGE [Info]	[fetchCompletions] Request dd8b11f4-177b-477e-a208-bec4fd3f788e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 274.5400999998674ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:42:34.274
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:42:34.887
+!MESSAGE [Info]	[fetchCompletions] Request 18ad55c4-d91e-4d8c-b4ea-6545c0c48490 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 270.0431000001263ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:42:34.888
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:42:37.080
+!MESSAGE [Info]	[fetchCompletions] Request 617de21c-ab35-4a81-9f49-ea3b94d71087 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 605.6796999999788ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:42:37.081
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:42:37.614
+!MESSAGE [Info]	[fetchCompletions] Request 0e870b8a-bd96-412a-a470-2c8322c5c3bf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 297.19940000004135ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:42:37.615
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:42:37.962
+!MESSAGE [Info]	[fetchCompletions] Request 7b3882a6-0082-434b-8c4b-bf6a45f5b731 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 290.0759000000544ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:42:37.964
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:42:38.275
+!MESSAGE [Info]	[fetchCompletions] Request 431628bd-6643-4951-8a84-66e9eac00900 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 276.6938000000082ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:42:38.277
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:42:38.791
+!MESSAGE [Info]	[fetchCompletions] Request efe86ca4-9010-4b8a-9b20-2aaef8d877e6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 498.84030000003986ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:42:39.000
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 17:42:46.100
+!MESSAGE Classpath changed for project: notification-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 17:42:46.373
+!MESSAGE Classpath changed for project: notification-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 17:42:50.195
+!MESSAGE Classpath changed for project: notification-service
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:43:34.834
+!MESSAGE [Info]	[fetchChat] Request e841be48-60a1-46ab-941e-d23d7f9b3476 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1661.8512999999803ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:43:34.915
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:43:35.743
+!MESSAGE [Info]	[fetchChat] Request aa422a3f-af5f-4d87-b1c8-a303ee98a613 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 812.1417000000365ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:43:38.563
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:43:38.694
+!MESSAGE [Info]	[fetchChat] Request 98b968c4-1f50-4848-aadd-7356cb59639f at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 881.0755000000354ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:43:38.980
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:43:49.562
+!MESSAGE [Info]	[fetchCompletions] Request 102a8e2f-2a3a-4fe6-af99-e253870485b7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 754.5755000000354ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:43:49.563
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:43:53.101
+!MESSAGE [Info]	[fetchCompletions] Request 7ab42757-7338-47a6-a162-903b780705cd at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 414.9438999998383ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:43:53.101
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:45:02.573
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:45:02.576
+!MESSAGE [Info]	[fetchChat] Request 03b09777-2958-425c-a2b2-4812b2618e79 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 680.3115000000689ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:45:03.242
+!MESSAGE [Info]	[fetchChat] Request 374a0a68-5886-4299-a5c4-0ceba1b9e7b9 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 648.8181999998633ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:45:05.281
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:45:05.282
+!MESSAGE [Info]	[fetchChat] Request 74228e70-728b-4a6f-9c54-4a4bfaa35809 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 627.3298000001814ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:45:05.282
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:45:41.788
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:45:41.790
+!MESSAGE [Info]	[fetchCompletions] Request 31250b0d-372e-4da1-98d5-c39e975c862b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 913.4805000000633ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:45:47.346
+!MESSAGE [Info]	[fetchCompletions] Request c07d432e-f11c-46b9-9e3c-2c6307d53a94 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 509.75800000014715ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:45:47.347
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:45:47.630
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:45:47.630
+!MESSAGE [Info]	[fetchCompletions] Request f292ce12-1d1b-4345-a177-418a112b451f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 266.34499999997206ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:45:55.286
+!MESSAGE [Info]	[fetchCompletions] Request 082b4fb9-0bd7-4d04-89de-7d6911e4e1fa at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 359.2583000001032ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:45:55.287
+!MESSAGE [Info]	[ghostText] Filtered out solution matching next line
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:45:55.288
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:45:55.615
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:45:55.616
+!MESSAGE [Info]	[fetchCompletions] Request 5af05e38-6d3f-431d-9410-f6823d8ffe28 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 304.6662999999244ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:04.251
+!MESSAGE [Info]	[fetchCompletions] Request c3c7dcad-c585-46b6-9d4b-822cf4f21934 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 333.5775999999605ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:04.252
+!MESSAGE [Info]	[ghostText] Filtered out solution matching next line
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:04.254
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:04.595
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:04.596
+!MESSAGE [Info]	[fetchCompletions] Request 4558e393-a8b3-4e4b-b439-ae4be2cae325 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 321.93510000011884ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:04.895
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:04.895
+!MESSAGE [Info]	[fetchCompletions] Request 6d96e07c-a027-465c-8c09-46f51cc5389d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 269.82400000002235ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:08.854
+!MESSAGE [Info]	[fetchCompletions] Request a5d027cc-b2ce-48d2-9b2e-28c001572822 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 351.8752000001259ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:08.855
+!MESSAGE [Info]	[ghostText] Filtered out solution matching next line
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:08.856
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:09.171
+!MESSAGE [Info]	[fetchCompletions] Request 437b2eb3-561d-40ab-943f-679ac9be0599 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 292.749599999981ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:09.172
+!MESSAGE [Info]	[ghostText] Filtered out solution matching next line
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:09.173
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:09.461
+!MESSAGE [Info]	[fetchCompletions] Request 06a1835f-2b4f-4646-bcec-3fa44582977c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 265.8974000001326ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:09.462
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:15.904
+!MESSAGE [Info]	[fetchCompletions] Request f91c2dd2-665e-479e-b438-368167ef4295 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 324.9973999999929ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:15.905
+!MESSAGE [Info]	[ghostText] Filtered out solution matching next line
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:15.906
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:16.242
+!MESSAGE [Info]	[fetchCompletions] Request 78013a32-e24f-4138-8b02-feef170aeffd at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 300.0230000000447ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:16.243
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:16.553
+!MESSAGE [Info]	[fetchCompletions] Request 1468633c-368e-4209-922a-0f4101e8e624 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 265.1573999999091ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:16.554
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:24.695
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:24.696
+!MESSAGE [Info]	[fetchCompletions] Request 3743fedd-8746-4867-8fdf-1c43edaf8a50 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 1077.2425999999978ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:25.048
+!MESSAGE [Info]	[fetchCompletions] Request de61c169-e44d-4297-bb64-5aa1d7d4cdbb at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 335.56790000014007ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:25.049
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:50.775
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:50.776
+!MESSAGE [Info]	[fetchChat] Request 4b1c8370-ab83-4483-9f21-9f54e94d18f8 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 792.4841000000015ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:46:51.624
+!MESSAGE [Info]	[fetchChat] Request 93daf72f-5b39-423c-b175-613600028091 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 821.9601000000257ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:47:00.127
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:47:00.257
+!MESSAGE [Info]	[fetchChat] Request ddf9a33d-dc15-4a19-99f1-0348b6cd79c4 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 585.185999999987ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:47:00.473
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:47:13.718
+!MESSAGE [Info]	[fetchCompletions] Request dabc34ac-7311-40dc-82ab-4031f47767cf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 434.32340000011027ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:47:13.719
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:47:30.636
+!MESSAGE [Info]	[fetchCompletions] Request 49da1a6f-d285-4fc4-8dea-99b8a17e91ce at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 280.92559999995865ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:47:30.637
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:47:54.517
+!MESSAGE [Info]	[fetchChat] Request 2275070c-eab1-4f61-bbc8-25fee766f79c at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 616.4270000001416ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:47:54.530
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:47:55.527
+!MESSAGE [Info]	[fetchChat] Request 0ea8e1c9-6e07-49f8-bff6-9ed33b60d9a2 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 972.3485000000801ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:47:57.423
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:47:57.424
+!MESSAGE [Info]	[fetchChat] Request c51fa8c9-e420-4c09-ba33-445c90e51ca6 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 623.6173000000417ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:47:57.596
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:49:30.694
+!MESSAGE [Info]	[fetchChat] Request a474f2c0-f7e3-4633-93b4-32ce64d1991d at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 698.0461999999825ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:49:30.762
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:49:31.675
+!MESSAGE [Info]	[fetchChat] Request 0f469725-cbe5-4008-81ee-d7d109d30e2d at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 894.9640000001527ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:49:34.154
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:49:34.155
+!MESSAGE [Info]	[fetchChat] Request 8c2030ac-de85-4c3b-8b4e-73d939535421 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 613.5700000000652ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:49:34.156
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:49:45.810
+!MESSAGE [Info]	[fetchCompletions] Request 515dea03-4a29-4447-80e1-8759c16423db at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 746.4266999999527ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:49:45.811
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:49:48.200
+!MESSAGE [Info]	[fetchCompletions] Request b59ae26b-a989-4da6-b262-5cbfe5613e6e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 978.9620000000577ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:49:49.855
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:50:26.874
+!MESSAGE [Info]	[fetchChat] Request dd133e4d-6f11-4d67-9286-9f36e333919c at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 626.3977999999188ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:50:26.886
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:50:27.693
+!MESSAGE [Info]	[fetchChat] Request b026a350-0c31-47b0-af7c-098003a60dcb at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 779.6003000000492ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:50:31.352
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:50:31.353
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:50:31.354
+!MESSAGE [Info]	[fetchChat] Request f4be76d9-7acc-4fca-baef-90c576e06cf5 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 757.2091999999247ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:50:57.664
+!MESSAGE [Info]	[fetchChat] Request 7d115545-db00-4b83-b0bb-07b884e61550 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 614.3366999998689ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:50:57.720
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:50:59.403
+!MESSAGE [Info]	[fetchChat] Request 1fe947cc-ae5f-44d0-99af-5752a7e0a93b at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1653.627600000007ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:51:02.777
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:51:02.778
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:51:02.778
+!MESSAGE [Info]	[fetchChat] Request eceffc4e-d61a-4e96-88c4-104b537dabcc at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 728.1543000000529ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:51:13.018
+!MESSAGE [Info]	[fetchCompletions] Request f4ce8bb2-a1ed-4111-bdf5-edcd088a95ba at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 375.5435999999754ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:51:13.019
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:51:33.909
+!MESSAGE [Info]	[fetchChat] Request 4041da9a-9ec5-4948-949f-5bba256ab5e1 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 965.7633999998216ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:51:33.910
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:51:35.182
+!MESSAGE [Info]	[fetchChat] Request cb18dbee-fb8b-4091-88a6-23c7c1d6dd9d at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 836.721600000048ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:51:36.882
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:51:37.194
+!MESSAGE [Info]	[fetchChat] Request 9e9eaac1-b298-417d-a7b8-f0a79f857e5e at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 637.0719000000972ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:51:37.299
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:52:08.299
+!MESSAGE [Info]	[fetchChat] Request d0bc54f0-8ae1-4440-9f0b-fa781470b9b4 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 654.6921999999322ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:52:08.300
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:52:09.199
+!MESSAGE [Info]	[fetchChat] Request 5549bb24-e20d-48e1-b9b3-9ad8201bd7bf at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 878.9793000000063ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:52:13.142
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:52:13.143
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:52:13.144
+!MESSAGE [Info]	[fetchChat] Request 8d326fb6-e9ed-45e3-9ca0-e6410c50480e at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 799.592699999921ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:54:06.591
+!MESSAGE [Info]	[fetchChat] Request 163c4731-299f-484a-941c-8ca24e12196c at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 650.1902999999002ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:54:06.655
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:54:07.494
+!MESSAGE [Info]	[fetchChat] Request b7ebedf5-7e62-4ad0-ad56-115b0f3fc892 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 821.8778999999631ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:54:34.699
+!MESSAGE [Info]	[fetchChat] Request b1b0dcb4-61ac-407e-abac-a9f808b4cf59 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1124.4746999999043ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:54:34.700
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:54:35.040
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:57:12.924
+!MESSAGE [Info]	[fetchCompletions] Request 64c82064-ac4a-43a5-9581-598af9f1eb3a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 934.6601999998093ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 17:57:12.924
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+!SESSION 2025-07-13 19:52:58.335 -----------------------------------------------
+eclipse.buildId=4.35.0.202503181406
+java.version=21.0.6
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-13 19:53:02.907
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.lemminx.uber-jar 4 0 2025-07-13 19:53:03.348
+!MESSAGE bundle org.eclipse.lemminx.uber-jar:0.29.0 (328) Component descriptor entry 'OSGI-INF/*.xml' not found
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-13 19:53:14.161
+!MESSAGE Logback config file: C:\Users\aadit\OneDrive\Desktop\CASE STUDY\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.0.20241001-1350.xml
+
+!ENTRY org.eclipse.ui 2 0 2025-07-13 19:53:15.103
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-07-13 19:53:15.103
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2025-07-13 19:53:15.684
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-07-13 19:53:15.684
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-07-13 19:53:25.329
+!MESSAGE Command list starting LS: org.springframework.tooling.boot.ls
+START:
+D:\sts-4.29.1.RELEASE\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529\jre\bin\javaw.exe
+-Dsts.lsp.client=eclipse
+-Xmx1024m
+-XX:TieredStopAtLevel=1
+-Dspring.config.location=classpath:/application.properties
+-Xlog:jni+resolve=off
+-XX:ErrorFile=C:/Users/aadit/OneDrive/Desktop/CASE STUDY/.metadata/.plugins/org.springframework.tooling.boot.ls/fatal-error-spring-boot_1752416605327
+-Dlanguageserver.hover-timeout=225
+-jar
+D:\sts-4.29.1.RELEASE\plugins\org.springframework.tooling.boot.ls_1.61.1.202503181316\servers\spring-boot-language-server\spring-boot-language-server-1.61.1-SNAPSHOT-exec.jar
+END
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 19:53:25.331
+!MESSAGE DelegatingStreamConnectionProvider - Starting Boot LS
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-07-13 19:53:25.374
+!MESSAGE Started org.springframework.tooling.boot.ls LS process 424
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-07-13 19:53:31.050
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-07-13 19:53:31.080
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\aadit'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-07-13 19:53:31.114
+!MESSAGE [Info] Lsp agent started successfully.
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 19:53:31.277
+!MESSAGE Boot project ADDED: auth-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 19:53:31.279
+!MESSAGE Starting Boot LS...
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 19:53:31.283
+!MESSAGE Started Boot LS process
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 19:53:31.285
+!MESSAGE Boot project ADDED: eureka-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 19:53:31.290
+!MESSAGE Boot project ADDED: gateway-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 19:53:31.293
+!MESSAGE Boot project ADDED: guest-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 19:53:31.295
+!MESSAGE Boot project ADDED: notification-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 19:53:31.298
+!MESSAGE Boot project ADDED: reservation-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 19:53:31.300
+!MESSAGE Boot project ADDED: room-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 19:53:31.303
+!MESSAGE Boot project ADDED: staff-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-13 19:53:31.304
+!MESSAGE Boot project ADDED: transaction-service
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 19:53:35.969
+!MESSAGE [Info]	[lsp] GitHub Copilot Language Server 1.335.0 initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 19:53:38.021
+!MESSAGE [Info]	[certificates] Removed 9 expired certificates
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:06:40.773
+!MESSAGE [Info]	[fetchChat] Request 421136f2-1c0a-4cc1-80da-354ddf15cf7b at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1274.8064000000013ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:06:41.120
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:06:42.251
+!MESSAGE [Info]	[fetchChat] Request c4901f89-d8ff-40cb-bb6d-3bdd7b961b26 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1082.4664999999804ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:06:44.915
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:06:45.368
+!MESSAGE [Info]	[fetchChat] Request fa2e7020-faf2-4158-9b7d-1f3ac9f55014 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 546.7256999999518ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:06:45.595
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:07:11.824
+!MESSAGE [Info]	[fetchChat] Request 17a77eaf-7c39-4359-a4f4-9dc866cfc8a9 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 547.3843999999808ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:07:12.111
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:07:13.009
+!MESSAGE [Info]	[fetchChat] Request de2e76ae-8b62-4377-835d-478954763584 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 875.6650000000373ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:07:30.012
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:07:30.698
+!MESSAGE [Info]	[fetchChat] Request 37e6a5bb-5ab1-4aba-b30c-87646d3da562 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 820.890800000052ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:07:30.762
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:07:52.389
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:07:52.390
+!MESSAGE [Info]	[fetchChat] Request 10f0fc5a-0bcb-4570-a10a-9ff6e2caafeb at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 792.3716999999015ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:07:53.405
+!MESSAGE [Info]	[fetchChat] Request 4d6e9267-842b-418f-9e2a-3e6061884cfc at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 985.0539000000572ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:07:55.170
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:07:55.711
+!MESSAGE [Info]	[fetchChat] Request be62863c-d657-4c63-bb72-4e15786801eb at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 735.3625000000466ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:07:55.815
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:08:13.973
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:08:13.975
+!MESSAGE [Info]	[fetchCompletions] Request 31b6d86f-14fb-4d11-bb34-46f147afa5ed at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 1194.6611000000266ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:08:20.813
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:08:20.813
+!MESSAGE [Info]	[fetchCompletions] Request 0da7ed70-dd94-4c12-8290-1f6d908b74a3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 417.7760999999009ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:08:21.165
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:08:21.166
+!MESSAGE [Info]	[fetchCompletions] Request 95a78096-49d4-433f-ac70-0566480f162c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 332.9910999999847ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:08:39.401
+!MESSAGE [Info]	[fetchChat] Request bc0e3bb7-b4f9-4454-8c70-a72340fbb909 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 797.5547000000952ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:08:39.402
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:08:40.462
+!MESSAGE [Info]	[fetchChat] Request 132bfd5c-54df-4477-8ec9-7ab791662976 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1037.3216000000248ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:08:46.010
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:08:46.011
+!MESSAGE [Info]	[fetchChat] Request d90ecd6c-6e3d-4275-8a94-da67c2ea1c80 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 606.7957999999635ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:08:46.218
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:11:16.115
+!MESSAGE [Info]	[fetchChat] Request 7958300f-a203-4b04-a1a3-e0a96709271d at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1805.5367000000551ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:11:16.537
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:11:17.513
+!MESSAGE [Info]	[fetchChat] Request 8a3167d7-19da-4dee-8002-b079bc419ee7 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 944.4462999999523ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:11:24.411
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:11:24.412
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:11:24.413
+!MESSAGE [Info]	[fetchChat] Request b4c851c5-8b97-4570-81da-d429f2a58413 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 767.0049000000581ms
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-07-13 20:12:54.302
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/aadit/OneDrive/Desktop/CASE%20STUDY/staff-service/src/main/java/com/hms/staff/exception/StaffAlreadyExistsException.java
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:13:20.492
+!MESSAGE [Info]	[fetchChat] Request e5773378-b09b-4464-bbc3-964e86b58b01 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 738.6912000000011ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:13:20.525
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:13:21.567
+!MESSAGE [Info]	[fetchChat] Request ee75314d-724e-4ac1-891d-75b2c43ff1ae at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1009.877800000133ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:13:24.594
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:13:25.270
+!MESSAGE [Info]	[fetchChat] Request d69ec7bf-3a86-45cf-92a2-e27fcb7cfff7 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 722.5190999999177ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:13:25.512
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:13:35.246
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:13:35.247
+!MESSAGE [Info]	[fetchChat] Request 22f300e8-9c4e-4ef1-9590-3f3ca6aefda9 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 974.7434000000358ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:13:36.238
+!MESSAGE [Info]	[fetchChat] Request b7de34a7-69eb-4f17-89ab-6e2c9a800197 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 947.9972000000998ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:13:51.304
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:13:51.305
+!MESSAGE [Info]	[fetchChat] Request eca5937f-f01f-4cd1-ab6a-1ea181892f75 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 767.6156999999657ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:13:51.342
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:14:30.643
+!MESSAGE [Info]	[fetchChat] Request c5995a02-653e-4222-be32-69cd675ed99e at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 770.3837000001222ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:14:30.650
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:14:31.632
+!MESSAGE [Info]	[fetchChat] Request 4a0f5a84-3c09-40e5-8c59-ce506f37a049 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 957.2308000000194ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:14:34.115
+!MESSAGE [Info]	[fetchChat] Request 9832da17-2968-408a-ad83-bb35101151ed at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 799.4943999999668ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:14:34.116
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:14:34.118
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:17:28.442
+!MESSAGE [Info]	[fetchChat] Request 454a6a65-e24c-4f4c-a0db-150fdc77c938 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1844.4786000000313ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:17:28.861
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:17:29.762
+!MESSAGE [Info]	[fetchChat] Request 383db68d-6e23-410d-8f6d-6c1a91db2343 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 880.1325999998953ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:17:32.210
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:17:32.885
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:17:32.886
+!MESSAGE [Info]	[fetchChat] Request 7b0254e5-52cb-482b-8104-5d05fcf909e5 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1917.6174000001047ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:18:30.170
+!MESSAGE [Info]	[fetchChat] Request 3bc14925-9737-4316-bb50-a93d2ba11d0c at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 857.9738000000361ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:18:30.171
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:18:30.959
+!MESSAGE [Info]	[fetchChat] Request c2819ab6-c880-4236-8fbf-f18643031f06 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 766.4614999999758ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:18:36.503
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:18:36.503
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:18:36.504
+!MESSAGE [Info]	[fetchChat] Request 203fe81e-2350-4d03-bbb8-045a9be0b99a at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 827.121399999829ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:19:40.547
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:19:40.548
+!MESSAGE [Info]	[fetchCompletions] Request 336e98ee-a625-4166-8609-c3739eb69178 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 1990.5370999998413ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:19:40.951
+!MESSAGE [Info]	[fetchCompletions] Request c307b98e-53c3-428c-8f9c-db9c82e74eb3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 367.41689999983646ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:19:40.957
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:19:56.042
+!MESSAGE [Info]	[fetchCompletions] Request f44d3f76-aaf2-4d90-9c71-ec5f9b265cf1 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 649.402599999914ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:19:56.044
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:19:59.847
+!MESSAGE [Info]	[fetchCompletions] Request b64399cb-e101-4fcd-a629-1ff3e9219805 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 411.4939000001177ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:19:59.848
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:20:00.199
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:20:00.199
+!MESSAGE [Info]	[fetchCompletions] Request cda29b96-d5f2-4e75-a880-2e6fa93cd972 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 312.6015999999363ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:20:15.359
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:20:15.360
+!MESSAGE [Info]	[fetchCompletions] Request 91c00a6c-b34d-44a7-aaee-217006873194 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 406.4727000000421ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:21:17.945
+!MESSAGE [Info]	[fetchChat] Request e4d27299-1e0e-4327-acde-2855cc80e784 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1720.6771000002045ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:21:18.401
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:21:19.247
+!MESSAGE [Info]	[fetchChat] Request f86693f2-26a5-44c8-8af2-3e55db288b5a at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 818.972000000067ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:21:23.981
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:21:23.982
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:21:23.982
+!MESSAGE [Info]	[fetchChat] Request a2c63a47-0e3e-4e0d-854f-a9b5a5bd840a at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 699.7645000000484ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:21:44.238
+!MESSAGE [Info]	[fetchCompletions] Request ff88e106-6d82-41e3-8acd-0755a00e1190 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 670.5194999999367ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:21:44.239
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:22:41.607
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:22:41.608
+!MESSAGE [Info]	[fetchChat] Request 19c5ebd7-c2fa-44d0-9d63-1eb525c02786 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 773.3985999999568ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:22:42.585
+!MESSAGE [Info]	[fetchChat] Request 4670947f-1c9c-41b5-a319-7b45525248d6 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 953.282600000035ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:22:53.624
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:22:53.625
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:22:53.625
+!MESSAGE [Info]	[fetchChat] Request 742668d0-1a7a-46b9-be2a-944960c7a328 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 654.3476999998093ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:26:34.043
+!MESSAGE [Info]	[fetchCompletions] Request 28364803-1c4a-40ef-b8b2-b4fc7f4fde5c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 1052.0449999999255ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:26:34.044
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:26:34.447
+!MESSAGE [Info]	[fetchCompletions] Request fb2170ff-3f38-4f33-8c2c-74f8b2dc035c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 377.5960999999661ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:26:34.448
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:27:28.673
+!MESSAGE [Info]	[fetchChat] Request c63e8347-e5d3-4987-9533-99956e235542 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1552.7929000000004ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:27:28.810
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:27:29.814
+!MESSAGE [Info]	[fetchChat] Request 17d1bbfa-eb47-4d3a-825d-8973c9b6d934 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 970.9003999999259ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:27:33.681
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:27:33.683
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:27:33.683
+!MESSAGE [Info]	[fetchChat] Request 555b009d-4708-4e12-ad00-234a6debec59 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 795.4761999999173ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:28:40.070
+!MESSAGE [Info]	[fetchChat] Request 906783c3-23a5-4fc7-a0e6-805d55d68999 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 959.7653999999166ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:28:40.323
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:28:41.307
+!MESSAGE [Info]	[fetchChat] Request 86f6a420-b7f2-434f-9615-4bbc958dde97 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 961.816800000146ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:28:51.158
+!MESSAGE [Info]	[fetchChat] Request b9e7fd2a-21b2-4012-8d16-c32d681bc7b3 at <https://api.individual.githubcopilot.com/chat/completions> finished with 402 status after 1588.001099999994ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2025-07-13 20:28:51.159
+!MESSAGE [Error]	[chat] Failed to fetch suggestions due to reason: You've reached your monthly chat messages quota. Upgrade to Copilot Pro (30-day free trial) or wait for your allowance to renew.
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:28:51.159
+!MESSAGE [Info]	[fetchChat] Request 6f50364f-5519-4b0e-9376-bb951f7e20f1 at <https://api.individual.githubcopilot.com/chat/completions> finished with 402 status after 403.10900000017136ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2025-07-13 20:28:51.160
+!MESSAGE [Error]	[chat] Failed to fetch suggestions, trying again...
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:28:51.161
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:34:31.664
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:34:31.665
+!MESSAGE [Info]	[fetchCompletions] Request 5123a2cd-b857-491e-ab2a-2bfefd29b29b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-4o-copilot/completions> finished with 200 status after 1079.344000000041ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:35:05.851
+!MESSAGE [Info]	[fetchChat] Request dbab4738-982d-40f4-8350-b1d8497f41d6 at <https://api.individual.githubcopilot.com/chat/completions> finished with 402 status after 2640.913100000005ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2025-07-13 20:35:05.853
+!MESSAGE [Error]	[chat] Failed to fetch prompt context, trying again...
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:35:06.586
+!MESSAGE [Info]	[fetchChat] Request d2df3459-f6a1-4eac-bf02-d4398a3f5b05 at <https://api.individual.githubcopilot.com/chat/completions> finished with 402 status after 729.8909999998286ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:35:08.476
+!MESSAGE [Info]	[fetchChat] Request 4125a898-d3c8-4237-a673-29901457ae6c at <https://api.individual.githubcopilot.com/chat/completions> finished with 402 status after 1865.3141999999061ms
+
+!ENTRY com.microsoft.copilot.eclipse 4 0 2025-07-13 20:35:08.477
+!MESSAGE [Error] Turn step failed, title=Generating response
+!STACK 0
+java.lang.IllegalStateException: Turn step failed, title=Generating response
+	at com.microsoft.copilot.eclipse.ui.chat.ChatView.onChatProgress(ChatView.java:343)
+	at com.microsoft.copilot.eclipse.core.chat.ChatEventsManager.notifyProgress(ChatEventsManager.java:53)
+	at com.microsoft.copilot.eclipse.core.lsp.CopilotLanguageClient.notifyProgress(CopilotLanguageClient.java:184)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.notify(GenericEndpoint.java:160)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleNotification(RemoteEndpoint.java:231)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4e.LanguageServerWrapper.lambda$3(LanguageServerWrapper.java:356)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+!ENTRY org.eclipse.lsp4e 4 0 2025-07-13 20:35:44.007
+!MESSAGE [Error]	[chat] Failed to fetch prompt context, trying again...
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:35:44.007
+!MESSAGE [Info]	[fetchChat] Request e51ab027-b658-4251-90c0-d5ced0303b98 at <https://api.individual.githubcopilot.com/chat/completions> finished with 402 status after 416.47750000003725ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:35:44.504
+!MESSAGE [Info]	[fetchChat] Request 6bbe2a08-54f7-4e85-8e6f-0da342595c3e at <https://api.individual.githubcopilot.com/chat/completions> finished with 402 status after 491.7121999999508ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:35:45.561
+!MESSAGE [Info]	[fetchChat] Request a16f5e3a-5f25-4f82-925c-6a466aa75d8f at <https://api.individual.githubcopilot.com/chat/completions> finished with 402 status after 1029.4309000000358ms
+
+!ENTRY com.microsoft.copilot.eclipse 4 0 2025-07-13 20:35:45.562
+!MESSAGE [Error] Turn step failed, title=Generating response
+!STACK 0
+java.lang.IllegalStateException: Turn step failed, title=Generating response
+	at com.microsoft.copilot.eclipse.ui.chat.ChatView.onChatProgress(ChatView.java:343)
+	at com.microsoft.copilot.eclipse.core.chat.ChatEventsManager.notifyProgress(ChatEventsManager.java:53)
+	at com.microsoft.copilot.eclipse.core.lsp.CopilotLanguageClient.notifyProgress(CopilotLanguageClient.java:184)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.notify(GenericEndpoint.java:160)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleNotification(RemoteEndpoint.java:231)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4e.LanguageServerWrapper.lambda$3(LanguageServerWrapper.java:356)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+!ENTRY org.eclipse.lsp4e 4 0 2025-07-13 20:35:56.669
+!MESSAGE [Error]	[chat] Failed to fetch prompt context, trying again...
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:35:56.670
+!MESSAGE [Info]	[fetchChat] Request 89a70065-c923-4127-b5e4-f9ba5a4c5294 at <https://api.individual.githubcopilot.com/chat/completions> finished with 402 status after 1475.1781999999657ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:35:57.092
+!MESSAGE [Info]	[fetchChat] Request 2f6cc7df-6ce0-4d0d-a174-1a5caf67a28c at <https://api.individual.githubcopilot.com/chat/completions> finished with 402 status after 415.3396000000648ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:35:58.318
+!MESSAGE [Info]	[fetchChat] Request 3942ceab-03c0-4243-aacf-fea90c068b24 at <https://api.individual.githubcopilot.com/chat/completions> finished with 402 status after 1208.837799999863ms
+
+!ENTRY com.microsoft.copilot.eclipse 4 0 2025-07-13 20:35:58.318
+!MESSAGE [Error] Turn step failed, title=Generating response
+!STACK 0
+java.lang.IllegalStateException: Turn step failed, title=Generating response
+	at com.microsoft.copilot.eclipse.ui.chat.ChatView.onChatProgress(ChatView.java:343)
+	at com.microsoft.copilot.eclipse.core.chat.ChatEventsManager.notifyProgress(ChatEventsManager.java:53)
+	at com.microsoft.copilot.eclipse.core.lsp.CopilotLanguageClient.notifyProgress(CopilotLanguageClient.java:184)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.notify(GenericEndpoint.java:160)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleNotification(RemoteEndpoint.java:231)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4e.LanguageServerWrapper.lambda$3(LanguageServerWrapper.java:356)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:36:35.839
+!MESSAGE [Info]	[fetchChat] Request 65587aef-2e83-450a-91f4-a71550493255 at <https://api.individual.githubcopilot.com/chat/completions> finished with 402 status after 581.9228000002913ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2025-07-13 20:36:35.841
+!MESSAGE [Error]	[chat] Failed to fetch prompt context, trying again...
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:36:36.247
+!MESSAGE [Info]	[fetchChat] Request 07f0e56b-2158-48d5-9496-9b56e12fb29e at <https://api.individual.githubcopilot.com/chat/completions> finished with 402 status after 402.8388000000268ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:36:37.566
+!MESSAGE [Info]	[fetchChat] Request b5937dfa-9194-4cd8-8546-bcd0f8232871 at <https://api.individual.githubcopilot.com/chat/completions> finished with 400 status after 1302.4292999999598ms
+
+!ENTRY com.microsoft.copilot.eclipse 4 0 2025-07-13 20:36:37.567
+!MESSAGE [Error] Turn step failed, title=Generating response
+!STACK 0
+java.lang.IllegalStateException: Turn step failed, title=Generating response
+	at com.microsoft.copilot.eclipse.ui.chat.ChatView.onChatProgress(ChatView.java:343)
+	at com.microsoft.copilot.eclipse.core.chat.ChatEventsManager.notifyProgress(ChatEventsManager.java:53)
+	at com.microsoft.copilot.eclipse.core.lsp.CopilotLanguageClient.notifyProgress(CopilotLanguageClient.java:184)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.notify(GenericEndpoint.java:160)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleNotification(RemoteEndpoint.java:231)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4e.LanguageServerWrapper.lambda$3(LanguageServerWrapper.java:356)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:36:48.831
+!MESSAGE [Info]	[fetchChat] Request 180b347a-ff32-4cce-94b0-c89fa35cf011 at <https://api.individual.githubcopilot.com/chat/completions> finished with 402 status after 1391.569700000342ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2025-07-13 20:36:48.831
+!MESSAGE [Error]	[chat] Failed to fetch prompt context, trying again...
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:36:49.902
+!MESSAGE [Info]	[fetchChat] Request a35693a4-afd8-46d6-89b4-1a16158995d0 at <https://api.individual.githubcopilot.com/chat/completions> finished with 402 status after 1065.9210000000894ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-13 20:36:51.626
+!MESSAGE [Info]	[fetchChat] Request 4eecb383-9855-4a63-9bcf-53c7a133d62a at <https://api.individual.githubcopilot.com/chat/completions> finished with 400 status after 1707.9591999999247ms
+
+!ENTRY com.microsoft.copilot.eclipse 4 0 2025-07-13 20:36:51.627
+!MESSAGE [Error] Turn step failed, title=Generating response
+!STACK 0
+java.lang.IllegalStateException: Turn step failed, title=Generating response
+	at com.microsoft.copilot.eclipse.ui.chat.ChatView.onChatProgress(ChatView.java:343)
+	at com.microsoft.copilot.eclipse.core.chat.ChatEventsManager.notifyProgress(ChatEventsManager.java:53)
+	at com.microsoft.copilot.eclipse.core.lsp.CopilotLanguageClient.notifyProgress(CopilotLanguageClient.java:184)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.notify(GenericEndpoint.java:160)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleNotification(RemoteEndpoint.java:231)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4e.LanguageServerWrapper.lambda$3(LanguageServerWrapper.java:356)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+!SESSION 2025-07-14 02:58:13.930 -----------------------------------------------
+eclipse.buildId=4.35.0.202503181406
+java.version=21.0.6
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-14 02:58:18.795
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.lemminx.uber-jar 4 0 2025-07-14 02:58:19.158
+!MESSAGE bundle org.eclipse.lemminx.uber-jar:0.29.0 (328) Component descriptor entry 'OSGI-INF/*.xml' not found
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-14 02:58:23.779
+!MESSAGE Logback config file: C:\Users\aadit\OneDrive\Desktop\CASE STUDY\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.0.20241001-1350.xml
+
+!ENTRY org.eclipse.ui 2 0 2025-07-14 02:58:24.750
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-07-14 02:58:24.751
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2025-07-14 02:58:25.294
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-07-14 02:58:25.294
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-07-14 02:58:33.183
+!MESSAGE Command list starting LS: org.springframework.tooling.boot.ls
+START:
+D:\sts-4.29.1.RELEASE\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529\jre\bin\javaw.exe
+-Dsts.lsp.client=eclipse
+-Xmx1024m
+-XX:TieredStopAtLevel=1
+-Dspring.config.location=classpath:/application.properties
+-Xlog:jni+resolve=off
+-XX:ErrorFile=C:/Users/aadit/OneDrive/Desktop/CASE STUDY/.metadata/.plugins/org.springframework.tooling.boot.ls/fatal-error-spring-boot_1752442113182
+-Dlanguageserver.hover-timeout=225
+-jar
+D:\sts-4.29.1.RELEASE\plugins\org.springframework.tooling.boot.ls_1.61.1.202503181316\servers\spring-boot-language-server\spring-boot-language-server-1.61.1-SNAPSHOT-exec.jar
+END
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-14 02:58:33.184
+!MESSAGE DelegatingStreamConnectionProvider - Starting Boot LS
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-07-14 02:58:33.211
+!MESSAGE Started org.springframework.tooling.boot.ls LS process 10888
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-07-14 02:58:37.542
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-07-14 02:58:37.582
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\aadit'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-14 02:58:37.773
+!MESSAGE Boot project ADDED: auth-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-14 02:58:37.774
+!MESSAGE Starting Boot LS...
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-14 02:58:37.775
+!MESSAGE Started Boot LS process
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-14 02:58:37.778
+!MESSAGE Boot project ADDED: eureka-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-14 02:58:37.779
+!MESSAGE Boot project ADDED: gateway-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-14 02:58:37.781
+!MESSAGE Boot project ADDED: guest-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-14 02:58:37.783
+!MESSAGE Boot project ADDED: notification-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-14 02:58:37.785
+!MESSAGE Boot project ADDED: reservation-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-14 02:58:37.787
+!MESSAGE Boot project ADDED: room-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-14 02:58:37.788
+!MESSAGE Boot project ADDED: staff-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-14 02:58:37.791
+!MESSAGE Boot project ADDED: transaction-service
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-07-14 02:58:37.932
+!MESSAGE [Info] Lsp agent started successfully.
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-14 02:58:42.291
+!MESSAGE [Info]	[lsp] GitHub Copilot Language Server 1.335.0 initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-14 02:58:43.958
+!MESSAGE [Info]	[certificates] Removed 9 expired certificates
+
+!ENTRY org.eclipse.jface 2 0 2025-07-14 02:58:47.850
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2025-07-14 02:58:47.850
+!MESSAGE A conflict occurred for CTRL+SHIFT+T:
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.jdt.ui.navigate.open.type,Open Type,
+		Open a type in a Java editor,
+		Category(org.eclipse.ui.category.navigate,Navigate,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.jdt.ui.navigate.open.type"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.lsp4e.symbolInWorkspace,Go to Symbol in Workspace,
+		,
+		Category(org.eclipse.lsp4e.category,Language Servers,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.lsp4e.symbolInWorkspace"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+!SESSION 2025-07-15 01:17:03.889 -----------------------------------------------
+eclipse.buildId=4.35.0.202503181406
+java.version=21.0.6
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-15 01:17:09.687
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.lemminx.uber-jar 4 0 2025-07-15 01:17:10.143
+!MESSAGE bundle org.eclipse.lemminx.uber-jar:0.29.0 (328) Component descriptor entry 'OSGI-INF/*.xml' not found
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-15 01:17:16.605
+!MESSAGE Logback config file: C:\Users\aadit\OneDrive\Desktop\CASE STUDY\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.0.20241001-1350.xml
+
+!ENTRY org.eclipse.ui 2 0 2025-07-15 01:17:17.537
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-07-15 01:17:17.538
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2025-07-15 01:17:18.145
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-07-15 01:17:18.145
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-07-15 01:17:26.387
+!MESSAGE Command list starting LS: org.springframework.tooling.boot.ls
+START:
+D:\sts-4.29.1.RELEASE\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529\jre\bin\javaw.exe
+-Dsts.lsp.client=eclipse
+-Xmx1024m
+-XX:TieredStopAtLevel=1
+-Dspring.config.location=classpath:/application.properties
+-Xlog:jni+resolve=off
+-XX:ErrorFile=C:/Users/aadit/OneDrive/Desktop/CASE STUDY/.metadata/.plugins/org.springframework.tooling.boot.ls/fatal-error-spring-boot_1752522446384
+-Dlanguageserver.hover-timeout=225
+-jar
+D:\sts-4.29.1.RELEASE\plugins\org.springframework.tooling.boot.ls_1.61.1.202503181316\servers\spring-boot-language-server\spring-boot-language-server-1.61.1-SNAPSHOT-exec.jar
+END
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-15 01:17:26.388
+!MESSAGE DelegatingStreamConnectionProvider - Starting Boot LS
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-07-15 01:17:26.423
+!MESSAGE Started org.springframework.tooling.boot.ls LS process 17768
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-07-15 01:17:30.301
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-07-15 01:17:30.320
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\aadit'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-07-15 01:17:30.663
+!MESSAGE [Info] Lsp agent started successfully.
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-15 01:17:30.872
+!MESSAGE Boot project ADDED: auth-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-15 01:17:30.874
+!MESSAGE Starting Boot LS...
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-15 01:17:30.876
+!MESSAGE Started Boot LS process
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-15 01:17:30.878
+!MESSAGE Boot project ADDED: eureka-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-15 01:17:30.907
+!MESSAGE Boot project ADDED: gateway-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-15 01:17:30.922
+!MESSAGE Boot project ADDED: guest-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-15 01:17:30.933
+!MESSAGE Boot project ADDED: notification-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-15 01:17:30.934
+!MESSAGE Boot project ADDED: reservation-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-15 01:17:30.936
+!MESSAGE Boot project ADDED: room-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-15 01:17:30.938
+!MESSAGE Boot project ADDED: staff-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-15 01:17:30.939
+!MESSAGE Boot project ADDED: transaction-service
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-15 01:17:34.227
+!MESSAGE [Info]	[lsp] GitHub Copilot Language Server 1.335.0 initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-15 01:17:36.320
+!MESSAGE [Info]	[certificates] Removed 9 expired certificates
+!SESSION 2025-07-21 00:02:41.838 -----------------------------------------------
+eclipse.buildId=4.35.0.202503181406
+java.version=21.0.6
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-21 00:02:45.530
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.lemminx.uber-jar 4 0 2025-07-21 00:02:45.818
+!MESSAGE bundle org.eclipse.lemminx.uber-jar:0.29.0 (328) Component descriptor entry 'OSGI-INF/*.xml' not found
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-21 00:02:52.114
+!MESSAGE Logback config file: C:\Users\aadit\OneDrive\Desktop\CASE STUDY\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.0.20241001-1350.xml
+
+!ENTRY org.eclipse.ui 2 0 2025-07-21 00:02:52.688
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-07-21 00:02:52.689
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2025-07-21 00:02:53.092
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-07-21 00:02:53.092
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-07-21 00:02:58.358
+!MESSAGE Command list starting LS: org.springframework.tooling.boot.ls
+START:
+D:\sts-4.29.1.RELEASE\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529\jre\bin\javaw.exe
+-Dsts.lsp.client=eclipse
+-Xmx1024m
+-XX:TieredStopAtLevel=1
+-Dspring.config.location=classpath:/application.properties
+-Xlog:jni+resolve=off
+-XX:ErrorFile=C:/Users/aadit/OneDrive/Desktop/CASE STUDY/.metadata/.plugins/org.springframework.tooling.boot.ls/fatal-error-spring-boot_1753036378357
+-Dlanguageserver.hover-timeout=225
+-jar
+D:\sts-4.29.1.RELEASE\plugins\org.springframework.tooling.boot.ls_1.61.1.202503181316\servers\spring-boot-language-server\spring-boot-language-server-1.61.1-SNAPSHOT-exec.jar
+END
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-21 00:02:58.359
+!MESSAGE DelegatingStreamConnectionProvider - Starting Boot LS
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-07-21 00:02:58.380
+!MESSAGE Started org.springframework.tooling.boot.ls LS process 5900
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-07-21 00:03:00.559
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-21 00:03:00.675
+!MESSAGE Boot project ADDED: auth-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-21 00:03:00.676
+!MESSAGE Starting Boot LS...
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-21 00:03:00.677
+!MESSAGE Started Boot LS process
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-21 00:03:00.678
+!MESSAGE Boot project ADDED: eureka-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-21 00:03:00.679
+!MESSAGE Boot project ADDED: gateway-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-21 00:03:00.680
+!MESSAGE Boot project ADDED: guest-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-21 00:03:00.681
+!MESSAGE Boot project ADDED: notification-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-21 00:03:00.681
+!MESSAGE Boot project ADDED: reservation-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-21 00:03:00.682
+!MESSAGE Boot project ADDED: room-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-21 00:03:00.683
+!MESSAGE Boot project ADDED: staff-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-21 00:03:00.684
+!MESSAGE Boot project ADDED: transaction-service
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-07-21 00:03:00.767
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\aadit'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-07-21 00:03:00.819
+!MESSAGE [Info] Lsp agent started successfully.
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-21 00:03:03.000
+!MESSAGE [Info]	[lsp] GitHub Copilot Language Server 1.335.0 initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-21 00:03:04.201
+!MESSAGE [Info]	[certificates] Removed 9 expired certificates
+
+!ENTRY org.eclipse.jface 2 0 2025-07-21 00:23:29.251
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2025-07-21 00:23:29.251
+!MESSAGE A conflict occurred for CTRL+SHIFT+T:
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.jdt.ui.navigate.open.type,Open Type,
+		Open a type in a Java editor,
+		Category(org.eclipse.ui.category.navigate,Navigate,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.jdt.ui.navigate.open.type"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.lsp4e.symbolInWorkspace,Go to Symbol in Workspace,
+		,
+		Category(org.eclipse.lsp4e.category,Language Servers,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.lsp4e.symbolInWorkspace"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+!SESSION 2025-07-24 14:25:36.423 -----------------------------------------------
+eclipse.buildId=4.35.0.202503181406
+java.version=21.0.6
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.springframework.boot.ide.branding.sts4
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.sts4
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-24 14:25:41.573
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.lemminx.uber-jar 4 0 2025-07-24 14:25:42.004
+!MESSAGE bundle org.eclipse.lemminx.uber-jar:0.29.0 (328) Component descriptor entry 'OSGI-INF/*.xml' not found
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-24 14:25:48.234
+!MESSAGE Logback config file: C:\Users\aadit\OneDrive\Desktop\CASE STUDY\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.0.20241001-1350.xml
+
+!ENTRY org.eclipse.ui 2 0 2025-07-24 14:25:49.195
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-07-24 14:25:49.195
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2025-07-24 14:25:49.784
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2025-07-24 14:25:49.784
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-07-24 14:25:57.990
+!MESSAGE Command list starting LS: org.springframework.tooling.boot.ls
+START:
+D:\sts-4.29.1.RELEASE\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529\jre\bin\javaw.exe
+-Dsts.lsp.client=eclipse
+-Xmx1024m
+-XX:TieredStopAtLevel=1
+-Dspring.config.location=classpath:/application.properties
+-Xlog:jni+resolve=off
+-XX:ErrorFile=C:/Users/aadit/OneDrive/Desktop/CASE STUDY/.metadata/.plugins/org.springframework.tooling.boot.ls/fatal-error-spring-boot_1753347357988
+-Dlanguageserver.hover-timeout=225
+-jar
+D:\sts-4.29.1.RELEASE\plugins\org.springframework.tooling.boot.ls_1.61.1.202503181316\servers\spring-boot-language-server\spring-boot-language-server-1.61.1-SNAPSHOT-exec.jar
+END
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-24 14:25:57.991
+!MESSAGE DelegatingStreamConnectionProvider - Starting Boot LS
+
+!ENTRY org.springframework.tooling.ls.eclipse.commons 1 0 2025-07-24 14:25:58.023
+!MESSAGE Started org.springframework.tooling.boot.ls LS process 24304
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-07-24 14:26:01.639
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-24 14:26:01.831
+!MESSAGE Boot project ADDED: auth-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-24 14:26:01.832
+!MESSAGE Starting Boot LS...
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-24 14:26:01.833
+!MESSAGE Started Boot LS process
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-24 14:26:01.834
+!MESSAGE Boot project ADDED: eureka-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-24 14:26:01.837
+!MESSAGE Boot project ADDED: gateway-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-24 14:26:01.839
+!MESSAGE Boot project ADDED: guest-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-24 14:26:01.840
+!MESSAGE Boot project ADDED: notification-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-24 14:26:01.841
+!MESSAGE Boot project ADDED: reservation-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-24 14:26:01.844
+!MESSAGE Boot project ADDED: room-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-24 14:26:01.845
+!MESSAGE Boot project ADDED: staff-service
+
+!ENTRY org.springframework.tooling.boot.ls 1 0 2025-07-24 14:26:01.846
+!MESSAGE Boot project ADDED: transaction-service
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-07-24 14:26:01.968
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\aadit'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-07-24 14:26:02.079
+!MESSAGE [Info] Lsp agent started successfully.
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-24 14:26:05.466
+!MESSAGE [Info]	[lsp] GitHub Copilot Language Server 1.335.0 initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-24 14:26:07.069
+!MESSAGE [Info]	[certificates] Removed 9 expired certificates
+
+!ENTRY org.eclipse.lsp4e 2 0 2025-07-24 14:52:05.788
+!MESSAGE Javadoc unavailable. Failed to obtain it.
+!STACK 0
+java.lang.InterruptedException
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:386)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2096)
+	at org.eclipse.lsp4e.jdt.LSJavaHoverProvider.getHoverInfo2(LSJavaHoverProvider.java:66)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:165)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:131)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavaEditorTextHoverProxy.getHoverInfo2(JavaEditorTextHoverProxy.java:89)
+	at org.eclipse.jface.text.TextViewerHoverManager$1.run(TextViewerHoverManager.java:155)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-24 14:52:21.049
+!MESSAGE [Info]	[fetchChat] Request 0fc6e0aa-8d48-4f8d-b672-f1bd5e0a7301 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 754.2239000000991ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-24 14:52:21.409
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-24 14:52:22.294
+!MESSAGE [Info]	[fetchChat] Request ef33b6c4-5203-4e4a-a5a0-2b0882510de2 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 839.562900000019ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-24 14:52:30.567
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-24 14:52:31.303
+!MESSAGE [Info]	[fetchChat] Request af1e08db-35a0-4aa4-ad05-b5fcc25560c3 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 710.123900000006ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-07-24 14:52:31.520
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.jface 2 0 2025-07-24 14:53:16.783
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2025-07-24 14:53:16.783
+!MESSAGE A conflict occurred for CTRL+SHIFT+T:
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.jdt.ui.navigate.open.type,Open Type,
+		Open a type in a Java editor,
+		Category(org.eclipse.ui.category.navigate,Navigate,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.jdt.ui.navigate.open.type"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.lsp4e.symbolInWorkspace,Go to Symbol in Workspace,
+		,
+		Category(org.eclipse.lsp4e.category,Language Servers,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.lsp4e.symbolInWorkspace"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+
+!ENTRY org.eclipse.epp.mpc.ui 2 0 2025-07-24 14:53:20.805
+!MESSAGE Failed to download resource for entry 'OpenAPI (Swagger) Editor 1.0.93' (5293076) from https://marketplace.eclipse.org/sites/default/files/styles/medium/public/Screenshot%202020-11-11%20at%2019.32.34.png?itok=f2qLCGDm
+!STACK 1
+org.eclipse.core.runtime.CoreException: status code: 400, reason phrase: Bad request
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.HttpClientTransport.stream(HttpClientTransport.java:109)
+	at org.eclipse.epp.internal.mpc.core.util.FallbackTransportFactory$FallbackTransport.stream(FallbackTransportFactory.java:74)
+	at org.eclipse.epp.internal.mpc.ui.catalog.ResourceProvider$1.run(ResourceProvider.java:308)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+	Suppressed: org.eclipse.core.runtime.CoreException: Bad HTTP Request: https://marketplace.eclipse.org/sites/default/files/styles/medium/public/Screenshot%202020-11-11%20at%2019.32.34.png?itok=f2qLCGDm
+		at org.eclipse.equinox.internal.p2.transport.ecf.RepositoryTransport.stream(RepositoryTransport.java:220)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.eclipse.epp.internal.mpc.core.util.AbstractP2TransportFactory.invokeStream(AbstractP2TransportFactory.java:37)
+		at org.eclipse.epp.internal.mpc.core.util.TransportFactory.lambda$0(TransportFactory.java:421)
+		at org.eclipse.epp.internal.mpc.core.util.FallbackTransportFactory$FallbackTransport.primaryFailed(FallbackTransportFactory.java:130)
+		at org.eclipse.epp.internal.mpc.core.util.FallbackTransportFactory$FallbackTransport.stream(FallbackTransportFactory.java:91)
+		... 2 more
+	Caused by: org.eclipse.ecf.filetransfer.IncomingFileTransferException: HttpComponents connection error response code 400.
+		at org.eclipse.ecf.provider.filetransfer.httpclientjava.HttpClientRetrieveFileTransfer.openStreams(HttpClientRetrieveFileTransfer.java:623)
+		at org.eclipse.ecf.provider.filetransfer.retrieve.AbstractRetrieveFileTransfer.sendRetrieveRequest(AbstractRetrieveFileTransfer.java:887)
+		at org.eclipse.ecf.provider.filetransfer.retrieve.MultiProtocolRetrieveAdapter.sendRetrieveRequest(MultiProtocolRetrieveAdapter.java:148)
+		at org.eclipse.equinox.internal.p2.transport.ecf.FileReader.sendRetrieveRequest(FileReader.java:456)
+		at org.eclipse.equinox.internal.p2.transport.ecf.FileReader.read(FileReader.java:294)
+		at org.eclipse.equinox.internal.p2.transport.ecf.RepositoryTransport.stream(RepositoryTransport.java:211)
+		... 8 more
+Caused by: org.apache.hc.client5.http.HttpResponseException: status code: 400, reason phrase: Bad request
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.RequestTemplate.handleResponseStatus(RequestTemplate.java:97)
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.HttpClientTransport$1.handleResponse(HttpClientTransport.java:128)
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.HttpClientTransport$1.handleResponse(HttpClientTransport.java:1)
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.RequestTemplate.execute(RequestTemplate.java:46)
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.HttpClientTransport.stream(HttpClientTransport.java:97)
+	... 3 more
+Contains: status code: 400, reason phrase: Bad request
+org.apache.hc.client5.http.HttpResponseException: status code: 400, reason phrase: Bad request
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.RequestTemplate.handleResponseStatus(RequestTemplate.java:97)
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.HttpClientTransport$1.handleResponse(HttpClientTransport.java:128)
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.HttpClientTransport$1.handleResponse(HttpClientTransport.java:1)
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.RequestTemplate.execute(RequestTemplate.java:46)
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.HttpClientTransport.stream(HttpClientTransport.java:97)
+	at org.eclipse.epp.internal.mpc.core.util.FallbackTransportFactory$FallbackTransport.stream(FallbackTransportFactory.java:74)
+	at org.eclipse.epp.internal.mpc.ui.catalog.ResourceProvider$1.run(ResourceProvider.java:308)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+!SUBENTRY 1 org.eclipse.epp.mpc.core 4 0 2025-07-24 14:53:20.807
+!MESSAGE status code: 400, reason phrase: Bad request
+!STACK 0
+org.apache.hc.client5.http.HttpResponseException: status code: 400, reason phrase: Bad request
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.RequestTemplate.handleResponseStatus(RequestTemplate.java:97)
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.HttpClientTransport$1.handleResponse(HttpClientTransport.java:128)
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.HttpClientTransport$1.handleResponse(HttpClientTransport.java:1)
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.RequestTemplate.execute(RequestTemplate.java:46)
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.HttpClientTransport.stream(HttpClientTransport.java:97)
+	at org.eclipse.epp.internal.mpc.core.util.FallbackTransportFactory$FallbackTransport.stream(FallbackTransportFactory.java:74)
+	at org.eclipse.epp.internal.mpc.ui.catalog.ResourceProvider$1.run(ResourceProvider.java:308)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+!SUBENTRY 2 org.eclipse.epp.mpc.core 4 0 2025-07-24 14:53:20.807
+!MESSAGE status code: 400, reason phrase: Bad request
+!STACK 0
+org.apache.hc.client5.http.HttpResponseException: status code: 400, reason phrase: Bad request
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.RequestTemplate.handleResponseStatus(RequestTemplate.java:97)
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.HttpClientTransport$1.handleResponse(HttpClientTransport.java:128)
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.HttpClientTransport$1.handleResponse(HttpClientTransport.java:1)
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.RequestTemplate.execute(RequestTemplate.java:46)
+	at org.eclipse.epp.internal.mpc.core.transport.httpclient.HttpClientTransport.stream(HttpClientTransport.java:97)
+	at org.eclipse.epp.internal.mpc.core.util.FallbackTransportFactory$FallbackTransport.stream(FallbackTransportFactory.java:74)
+	at org.eclipse.epp.internal.mpc.ui.catalog.ResourceProvider$1.run(ResourceProvider.java:308)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)

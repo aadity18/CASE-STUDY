@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;com.hms.rooms.model&apos; to &apos;com.hms.rooms.entity&apos;&#x0D;&#x0A;- Original project: &apos;room-service&apos;&#x0D;&#x0A;- Original element: &apos;room-service/src/main/java/com.hms.rooms.model&apos;&#x0D;&#x0A;- Renamed element: &apos;room-service/src/main/java/com.hms.rooms.entity&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;com.hms.rooms.model&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.hms.rooms.model" name="com.hms.rooms.entity" qualified="false" references="true" stamp="1745215783715" textual="false" version="1.0"/>
+</session>

@@ -1,0 +1,117 @@
+package com.hms.reservations.service;
+
+import com.hms.reservations.model.Reservation;
+import com.hms.reservations.model.ReservationSearchCriteria;
+import com.hms.reservations.repository.ReservationRepository;
+import org.springframework.stereotype.Service;
+import org.springframework.web.client.RestTemplate;
+
+import java.util.ArrayList;
+import java.util.List;
+
+@Service
+public class ReservationService {
+
+    private final ReservationRepository reservationRepository;
+    private final RestTemplate restTemplate;
+
+    public ReservationService(ReservationRepository reservationRepository, RestTemplate restTemplate) {
+        this.reservationRepository = reservationRepository;
+        this.restTemplate = restTemplate;
+    }
+
+    public String addReservation(Reservation reservation) {
+        // Check room availability
+        List<Reservation> existingReservations = reservationRepository.findAll();
+        for (Reservation existing : existingReservations) {
+            if (existing.getRoomId().equals(reservation.getRoomId()) &&
+                isOverlapping(reservation.getCheckInDate(), reservation.getCheckOutDate(),
+                              existing.getCheckInDate(), existing.getCheckOutDate())) {
+                return "Room " + reservation.getRoomId() + " is already reserved for the selected dates";
+            }
+        }
+        reservationRepository.save(reservation);
+        return "Reservation added successfully";
+    }
+
+    public List<Reservation> getAllReservations() {
+        return new ArrayList<>(reservationRepository.findAll());
+    }
+
+    public Reservation getReservationById(Long id) {
+        return reservationRepository.findById(id).orElse(null);
+    }
+
+    public String updateReservation(Long id, Reservation reservation) {
+        if (!reservationRepository.existsById(id)) {
+            return "Reservation not found";
+        }
+        reservation.setId(id);
+        reservationRepository.save(reservation);
+        return "Reservation updated successfully";
+    }
+
+    public String deleteReservation(Long id) {
+        if (!reservationRepository.existsById(id)) {
+            return "Reservation not found";
+        }
+        reservationRepository.deleteById(id);
+        return "Reservation deleted successfully";
+    }
+
+    public List<Reservation> getAvailableRooms(ReservationSearchCriteria criteria) {
+        List<Reservation> allReservations = reservationRepository.findAll();
+        List<Reservation> availableRooms = new ArrayList<>();
+
+        // Fetch all rooms from Room Service
+        String roomServiceUrl = "http://localhost:8081/rooms";
+        Room[] rooms = restTemplate.getForObject(roomServiceUrl, Room[].class);
+
+        if (rooms != null) {
+            for (Room room : rooms) {
+                boolean isAvailable = true;
+                for (Reservation res : allReservations) {
+                    if (res.getRoomId().equals(room.getId()) &&
+                        isOverlapping(criteria.getCheckIn(), criteria.getCheckOut(),
+                                      res.getCheckInDate(), res.getCheckOutDate())) {
+                        isAvailable = false;
+                        break;
+                    }
+                }
+                if (isAvailable && (room.getNumberOfChildren() >= criteria.getNumberOfChildren()) &&
+                    (room.getNumberOfAdults() >= criteria.getNumberOfAdults())) {
+                    availableRooms.add(new Reservation(null, null, criteria.getCheckIn(), criteria.getCheckOut(),
+                                                      criteria.getNumberOfChildren(), criteria.getNumberOfAdults(),
+                                                      calculateNights(criteria.getCheckIn(), criteria.getCheckOut()),
+                                                      "Available", null, room.getId()));
+                }
+            }
+        }
+        return availableRooms;
+    }
+
+    private boolean isOverlapping(String checkIn1, String checkOut1, String checkIn2, String checkOut2) {
+        // Simple date overlap check (assuming string comparison for simplicity; use Date/Time API in production)
+        return checkIn1.compareTo(checkOut2) < 0 && checkOut1.compareTo(checkIn2) > 0;
+    }
+
+    private int calculateNights(String checkIn, String checkOut) {
+        // Placeholder logic; use Date/Time API in production for accurate calculation
+        return Math.abs(Integer.parseInt(checkOut.split("-")[2]) - Integer.parseInt(checkIn.split("-")[2]));
+    }
+}
+
+class Room {
+    private Long id;
+    private String code;
+    private int numberOfChildren;
+    private int numberOfAdults;
+    private String status;
+    private String type;
+    private double rate;
+
+    // Getters
+    public Long getId() { return id; }
+    public int getNumberOfChildren() { return numberOfChildren; }
+    public int getNumberOfAdults() { return numberOfAdults; }
+}
